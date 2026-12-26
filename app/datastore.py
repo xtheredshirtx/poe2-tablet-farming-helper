@@ -12,7 +12,7 @@ else:
 SETTINGS_FILE = APP_DIR / "settings.json"
 
 DEFAULT_SETTINGS = {
-    "league": "Runes of Aldur",
+    "league": "Conquerors of Wraeclast",
     "trade_status": "securable",
     "budget_mode": "budget",
     "theme": "PoE Gold (default)",
@@ -84,6 +84,9 @@ class DataStore:
                     settings.update(json.load(f))
             except (json.JSONDecodeError, OSError):
                 pass
+        # a saved league that no longer exists would silently break every search
+        if settings.get("league") not in self.meta["leagues"]:
+            settings["league"] = self.meta["leagues"][0]
         return settings
 
     def save_settings(self):
@@ -92,18 +95,20 @@ class DataStore:
 
     # ---- tablet helpers -------------------------------------------------
     def tablet_base_names(self):
-        """Current in-game tablet bases (owner-confirmed). Bases flagged
-        removed_from_game (e.g. Expedition since the whispers rework) are
+        """Current in-game tablet bases. Bases flagged removed_from_game are
         excluded from the UI but their data stays on disk as legacy."""
         return [b["name"] for b in self.tablets["bases"]
                 if not b.get("removed_from_game")]
 
-    def mod_display_text(self, name_hint):
+    def mod_display_text(self, name_hint, base_name=None):
         """Resolve a community mod name/hint to the in-game modifier text.
         The game shows modifier text, never internal names, so UI cards should
-        display text. Returns the hint unchanged when nothing matches."""
-        pools = (self.tablets["shared_prefixes"] + self.tablets["shared_suffixes"])
-        for suffixes in self.tablets["type_suffixes"].values():
+        display text. Returns the hint unchanged when nothing matches.
+        base_name wins ties: names such as 'of Treasure' exist on two tablets."""
+        types = self.tablets["type_suffixes"]
+        pools = (types.get(base_name, [])
+                 + self.tablets["shared_prefixes"] + self.tablets["shared_suffixes"])
+        for suffixes in types.values():
             pools = pools + suffixes
         hint = name_hint.lower()
         best = None

@@ -1,7 +1,7 @@
 {
  "_source": "Craft of Exile beta data.json items filtered by Phase 6 special-base keyword list",
- "_patch": "0.5.4.1.2",
- "_accessed": "2026-07-05",
+ "_patch": "1.0.1.1",
+ "_accessed": "2026-12-26",
  "keywords": [
   "Gloam",
   "Tenebrous",
@@ -20,7 +20,7 @@
  ],
  "special_bases": [
   {
-   "coe_id": 2637,
+   "coe_id": 2698,
    "key": "Metadata/Items/Rings/FourRingLake1",
    "name": "Dusk Ring",
    "class_id": 33,
@@ -28,7 +28,7 @@
    "category": "Jewellery",
    "drop_level": 1,
    "implicit_mod_ids": [
-    1600
+    1729
    ],
    "implicits": [
     "+# Prefix Modifier allowed (1); # Suffix Modifier allowed (-1)"
@@ -43,7 +43,7 @@
    "wiki": "Dusk Ring"
   },
   {
-   "coe_id": 2638,
+   "coe_id": 2699,
    "key": "Metadata/Items/Rings/FourRingLake2",
    "name": "Gloam Ring",
    "class_id": 33,
@@ -51,7 +51,7 @@
    "category": "Jewellery",
    "drop_level": 1,
    "implicit_mod_ids": [
-    1601
+    1730
    ],
    "implicits": [
     "# Prefix Modifier allowed (-1); +# Suffix Modifier allowed (1)"
@@ -66,7 +66,7 @@
    "wiki": "Gloam Ring"
   },
   {
-   "coe_id": 2639,
+   "coe_id": 2700,
    "key": "Metadata/Items/Rings/FourRingLake3",
    "name": "Penumbra Ring",
    "class_id": 33,
@@ -74,7 +74,7 @@
    "category": "Jewellery",
    "drop_level": 1,
    "implicit_mod_ids": [
-    1602
+    1731
    ],
    "implicits": [
     "+# Prefix Modifiers allowed (2); # Suffix Modifiers allowed (-2)"
@@ -89,7 +89,7 @@
    "wiki": "Penumbra Ring"
   },
   {
-   "coe_id": 2640,
+   "coe_id": 2701,
    "key": "Metadata/Items/Rings/FourRingLake4",
    "name": "Tenebrous Ring",
    "class_id": 33,
@@ -97,7 +97,7 @@
    "category": "Jewellery",
    "drop_level": 1,
    "implicit_mod_ids": [
-    1603
+    1732
    ],
    "implicits": [
     "# Prefix Modifiers allowed (-2); +# Suffix Modifiers allowed (2)"
@@ -112,7 +112,7 @@
    "wiki": "Tenebrous Ring"
   },
   {
-   "coe_id": 2669,
+   "coe_id": 2730,
    "key": "Metadata/Items/Rings/FourRingBreach",
    "name": "Breach Ring",
    "class_id": 33,
@@ -120,10 +120,10 @@
    "category": "Jewellery",
    "drop_level": 40,
    "implicit_mod_ids": [
-    1598
+    1727
    ],
    "implicits": [
-    "+#% to Maximum [Quality] (20)"
+    "+#% to Maximum Quality (20)"
    ],
    "domain": "ITEM",
    "requirements": null,
@@ -135,7 +135,7 @@
    "wiki": "Breach Ring"
   },
   {
-   "coe_id": 2670,
+   "coe_id": 2731,
    "key": "Metadata/Items/Rings/FourRingBreach2",
    "name": "Refined Breach Ring",
    "class_id": 33,
@@ -143,10 +143,10 @@
    "category": "Jewellery",
    "drop_level": 40,
    "implicit_mod_ids": [
-    1599
+    1728
    ],
    "implicits": [
-    "+#% to Maximum [Quality] (25)"
+    "+#% to Maximum Quality (25)"
    ],
    "domain": "ITEM",
    "requirements": null,
@@ -158,7 +158,7 @@
    "wiki": "Refined Breach Ring"
   },
   {
-   "coe_id": 2601,
+   "coe_id": 2661,
    "key": "Metadata/Items/Belts/FourBeltB1",
    "name": "Stalking Belt",
    "class_id": 35,
@@ -166,11 +166,11 @@
    "category": "Jewellery",
    "drop_level": 50,
    "implicit_mod_ids": [
-    1628,
-    1624
+    1757,
+    1753
    ],
    "implicits": [
-    "Has # [Charm] Slot (1)",
+    "Has # Charm Slot (1)",
     "This item gains bonuses from Socketed Items as though it was Boots"
    ],
    "domain": "ITEM",
@@ -183,7 +183,7 @@
    "wiki": "Stalking Belt"
   },
   {
-   "coe_id": 3614,
+   "coe_id": 3698,
    "key": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3Endgame",
    "name": "Stalking Spear",
    "class_id": 43,
@@ -191,12 +191,12 @@
    "category": "One-Handed Weapon",
    "drop_level": 77,
    "implicit_mod_ids": [
-    1701,
-    1702
+    1996,
+    1893
    ],
    "implicits": [
     "",
-    "#% chance to [Maim|Maim] on [HitDamage|Hit] (15-25)"
+    "#% chance to Maim on Hit (15-25)"
    ],
    "domain": "ITEM",
    "requirements": {
@@ -217,7 +217,7 @@
    "wiki": "Stalking Spear"
   },
   {
-   "coe_id": 2379,
+   "coe_id": 2434,
    "key": "Metadata/Items/Armours/Helmets/FourHelmetStrIntUnique1",
    "name": "Tenebrous Crown",
    "class_id": 29,
@@ -244,7 +244,7 @@
    "wiki": "Tenebrous Crown"
   },
   {
-   "coe_id": 5356,
+   "coe_id": 5531,
    "key": "Metadata/Items/Armours/Helmets/FourHelmetStrIntVerisiumUnique1",
    "name": "Runemastered Tenebrous Crown",
    "class_id": 29,
@@ -272,7 +272,7 @@
    "wiki": "Runemastered Tenebrous Crown"
   },
   {
-   "coe_id": 2956,
+   "coe_id": 3018,
    "key": "Metadata/Items/Armours/Gloves/FourGlovesDex2Endgame",
    "name": "Stalking Bracers",
    "class_id": 17,
@@ -297,7 +297,7 @@
    "wiki": "Stalking Bracers"
   },
   {
-   "coe_id": 3441,
+   "coe_id": 3503,
    "key": "Metadata/Items/Armours/Gloves/FourGlovesDex2EndgameVerisium",
    "name": "Runeforged Stalking Bracers",
    "class_id": 17,
@@ -323,7 +323,7 @@
    "wiki": "Runeforged Stalking Bracers"
   },
   {
-   "coe_id": 2561,
+   "coe_id": 2618,
    "key": "Metadata/Items/Amulets/FourAmuletB1a",
    "name": "Lament Amulet",
    "class_id": 34,
@@ -331,7 +331,7 @@
    "category": "Jewellery",
    "drop_level": 42,
    "implicit_mod_ids": [
-    1582
+    1709
    ],
    "implicits": [
     "# Prefix Modifier allowed (-1)"
@@ -346,7 +346,7 @@
    "wiki": "Lament Amulet"
   },
   {
-   "coe_id": 2562,
+   "coe_id": 2619,
    "key": "Metadata/Items/Amulets/FourAmuletB1b",
    "name": "Portent Amulet",
    "class_id": 34,
@@ -354,7 +354,7 @@
    "category": "Jewellery",
    "drop_level": 42,
    "implicit_mod_ids": [
-    1583
+    1710
    ],
    "implicits": [
     "# Suffix Modifier allowed (-1)"
@@ -369,7 +369,7 @@
    "wiki": "Portent Amulet"
   },
   {
-   "coe_id": 2563,
+   "coe_id": 2620,
    "key": "Metadata/Items/Amulets/FourAmuletB1c",
    "name": "Absent Amulet",
    "class_id": 34,
@@ -377,7 +377,7 @@
    "category": "Jewellery",
    "drop_level": 50,
    "implicit_mod_ids": [
-    1584
+    1711
    ],
    "implicits": [
     "# Prefix Modifier allowed (-1); # Suffix Modifier allowed (-1)"
@@ -392,7 +392,7 @@
    "wiki": "Absent Amulet"
   },
   {
-   "coe_id": 2564,
+   "coe_id": 2621,
    "key": "Metadata/Items/Amulets/FourAmuletB2",
    "name": "Corona Amulet",
    "class_id": 34,
@@ -400,7 +400,7 @@
    "category": "Jewellery",
    "drop_level": 40,
    "implicit_mod_ids": [
-    1585
+    1712
    ],
    "implicits": [
     "This item gains bonuses from Socketed Items as though it was a Helmet"
@@ -415,7 +415,7 @@
    "wiki": "Corona Amulet"
   },
   {
-   "coe_id": 2641,
+   "coe_id": 2702,
    "key": "Metadata/Items/Amulets/FourAmuletLake1",
    "name": "Dusk Amulet",
    "class_id": 34,
@@ -423,7 +423,7 @@
    "category": "Jewellery",
    "drop_level": 1,
    "implicit_mod_ids": [
-    1576
+    1703
    ],
    "implicits": [
     "+# Prefix Modifier allowed (1); # Suffix Modifier allowed (-1)"
@@ -438,7 +438,7 @@
    "wiki": "Dusk Amulet"
   },
   {
-   "coe_id": 2642,
+   "coe_id": 2703,
    "key": "Metadata/Items/Amulets/FourAmuletLake2",
    "name": "Gloam Amulet",
    "class_id": 34,
@@ -446,7 +446,7 @@
    "category": "Jewellery",
    "drop_level": 1,
    "implicit_mod_ids": [
-    1577
+    1704
    ],
    "implicits": [
     "# Prefix Modifier allowed (-1); +# Suffix Modifier allowed (1)"
@@ -461,7 +461,7 @@
    "wiki": "Gloam Amulet"
   },
   {
-   "coe_id": 2643,
+   "coe_id": 2704,
    "key": "Metadata/Items/Amulets/FourAmuletLake3",
    "name": "Penumbra Amulet",
    "class_id": 34,
@@ -469,7 +469,7 @@
    "category": "Jewellery",
    "drop_level": 1,
    "implicit_mod_ids": [
-    1578
+    1705
    ],
    "implicits": [
     "+# Prefix Modifiers allowed (2); # Suffix Modifiers allowed (-2)"
@@ -484,7 +484,7 @@
    "wiki": "Penumbra Amulet"
   },
   {
-   "coe_id": 2644,
+   "coe_id": 2705,
    "key": "Metadata/Items/Amulets/FourAmuletLake4",
    "name": "Tenebrous Amulet",
    "class_id": 34,
@@ -492,7 +492,7 @@
    "category": "Jewellery",
    "drop_level": 1,
    "implicit_mod_ids": [
-    1579
+    1706
    ],
    "implicits": [
     "# Prefix Modifiers allowed (-2); +# Suffix Modifiers allowed (2)"
@@ -507,7 +507,7 @@
    "wiki": "Tenebrous Amulet"
   },
   {
-   "coe_id": 2646,
+   "coe_id": 2707,
    "key": "Metadata/Items/Amulets/FourAmuletDelirium2",
    "name": "Distorted Amulet",
    "class_id": 34,
@@ -515,7 +515,7 @@
    "category": "Jewellery",
    "drop_level": 1,
    "implicit_mod_ids": [
-    1581
+    1708
    ],
    "implicits": [
     "# Suffix Modifier allowed (-1)"
@@ -530,7 +530,7 @@
    "wiki": "Distorted Amulet"
   },
   {
-   "coe_id": 2650,
+   "coe_id": 2711,
    "key": "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3",
    "name": "Grasping Mail",
    "class_id": 105,
@@ -538,8 +538,8 @@
    "category": "Body Armour",
    "drop_level": 65,
    "implicit_mod_ids": [
-    15234,
-    15235
+    16447,
+    16448
    ],
    "implicits": [
     "Can roll Ring Modifiers",
@@ -566,7 +566,7 @@
    "wiki": "Grasping Mail"
   },
   {
-   "coe_id": 2651,
+   "coe_id": 2712,
    "key": "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3Verisium1",
    "name": "Runeforged Grasping Mail",
    "class_id": 105,
@@ -574,8 +574,8 @@
    "category": "Body Armour",
    "drop_level": 65,
    "implicit_mod_ids": [
-    15234,
-    15235
+    16447,
+    16448
    ],
    "implicits": [
     "Can roll Ring Modifiers",
@@ -601,7 +601,7 @@
    "wiki": "Runeforged Grasping Mail"
   },
   {
-   "coe_id": 2652,
+   "coe_id": 2713,
    "key": "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3Verisium2",
    "name": "Runeforged Grasping Mail",
    "class_id": 105,
@@ -609,8 +609,8 @@
    "category": "Body Armour",
    "drop_level": 65,
    "implicit_mod_ids": [
-    15234,
-    15235
+    16447,
+    16448
    ],
    "implicits": [
     "Can roll Ring Modifiers",
@@ -636,7 +636,7 @@
    "wiki": "Runeforged Grasping Mail"
   },
   {
-   "coe_id": 2653,
+   "coe_id": 2714,
    "key": "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3Verisium3",
    "name": "Runeforged Grasping Mail",
    "class_id": 105,
@@ -644,8 +644,8 @@
    "category": "Body Armour",
    "drop_level": 65,
    "implicit_mod_ids": [
-    15234,
-    15235
+    16447,
+    16448
    ],
    "implicits": [
     "Can roll Ring Modifiers",
@@ -671,7 +671,7 @@
    "wiki": "Runeforged Grasping Mail"
   },
   {
-   "coe_id": 2654,
+   "coe_id": 2715,
    "key": "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3Verisium4",
    "name": "Runeforged Grasping Mail",
    "class_id": 105,
@@ -679,8 +679,8 @@
    "category": "Body Armour",
    "drop_level": 65,
    "implicit_mod_ids": [
-    15234,
-    15235
+    16447,
+    16448
    ],
    "implicits": [
     "Can roll Ring Modifiers",
@@ -708,7 +708,7 @@
    "wiki": "Runeforged Grasping Mail"
   },
   {
-   "coe_id": 2655,
+   "coe_id": 2716,
    "key": "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3Verisium5",
    "name": "Runemastered Grasping Mail",
    "class_id": 105,
@@ -716,8 +716,8 @@
    "category": "Body Armour",
    "drop_level": 65,
    "implicit_mod_ids": [
-    15234,
-    15235
+    16447,
+    16448
    ],
    "implicits": [
     "Can roll Ring Modifiers",
@@ -741,7 +741,7 @@
    "wiki": "Runemastered Grasping Mail"
   },
   {
-   "coe_id": 2656,
+   "coe_id": 2717,
    "key": "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3Verisium6",
    "name": "Runemastered Grasping Mail",
    "class_id": 105,
@@ -749,8 +749,8 @@
    "category": "Body Armour",
    "drop_level": 65,
    "implicit_mod_ids": [
-    15234,
-    15235
+    16447,
+    16448
    ],
    "implicits": [
     "Can roll Ring Modifiers",
@@ -774,7 +774,7 @@
    "wiki": "Runemastered Grasping Mail"
   },
   {
-   "coe_id": 2657,
+   "coe_id": 2718,
    "key": "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3Verisium7",
    "name": "Runemastered Grasping Mail",
    "class_id": 105,
@@ -782,8 +782,8 @@
    "category": "Body Armour",
    "drop_level": 65,
    "implicit_mod_ids": [
-    15234,
-    15235
+    16447,
+    16448
    ],
    "implicits": [
     "Can roll Ring Modifiers",
@@ -807,7 +807,7 @@
    "wiki": "Runemastered Grasping Mail"
   },
   {
-   "coe_id": 2658,
+   "coe_id": 2719,
    "key": "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3Verisium8",
    "name": "Runemastered Grasping Mail",
    "class_id": 105,
@@ -815,8 +815,8 @@
    "category": "Body Armour",
    "drop_level": 65,
    "implicit_mod_ids": [
-    15234,
-    15235
+    16447,
+    16448
    ],
    "implicits": [
     "Can roll Ring Modifiers",
@@ -844,7 +844,7 @@
    "wiki": "Runemastered Grasping Mail"
   },
   {
-   "coe_id": 2659,
+   "coe_id": 2720,
    "key": "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3Verisium9",
    "name": "Runefather's Grasping Mail",
    "class_id": 105,
@@ -852,8 +852,8 @@
    "category": "Body Armour",
    "drop_level": 65,
    "implicit_mod_ids": [
-    15234,
-    15235
+    16447,
+    16448
    ],
    "implicits": [
     "Can roll Ring Modifiers",
@@ -877,7 +877,7 @@
    "wiki": "Runefather's Grasping Mail"
   },
   {
-   "coe_id": 4866,
+   "coe_id": 5008,
    "key": "Metadata/Items/Currency/AbyssalBenchTicketBreach",
    "name": "Altered Collarbone",
    "class_id": null,
@@ -886,7 +886,7 @@
    "drop_level": 1,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -896,7 +896,7 @@
    "wiki": "Altered Collarbone"
   },
   {
-   "coe_id": 4420,
+   "coe_id": 4547,
    "key": "Metadata/Items/Currency/OmenOnRegalPrefix",
    "name": "Omen of Sinistral Coronation",
    "class_id": null,
@@ -905,7 +905,7 @@
    "drop_level": 1,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -915,7 +915,7 @@
    "wiki": "Omen of Sinistral Coronation"
   },
   {
-   "coe_id": 4421,
+   "coe_id": 4548,
    "key": "Metadata/Items/Currency/OmenOnRegalSuffix",
    "name": "Omen of Dextral Coronation",
    "class_id": null,
@@ -924,7 +924,7 @@
    "drop_level": 1,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -934,7 +934,7 @@
    "wiki": "Omen of Dextral Coronation"
   },
   {
-   "coe_id": 4434,
+   "coe_id": 4561,
    "key": "Metadata/Items/Currency/OmenOnRegalAddExistingModType",
    "name": "Omen of Homogenising Coronation",
    "class_id": null,
@@ -943,7 +943,7 @@
    "drop_level": 75,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -953,7 +953,7 @@
    "wiki": "Omen of Homogenising Coronation"
   },
   {
-   "coe_id": 5196,
+   "coe_id": 5344,
    "key": "Metadata/Items/SoulCores/RuneOlrothsLegacyDuskVigil",
    "name": "Legacy of Dusk Vigil",
    "class_id": null,
@@ -962,7 +962,7 @@
    "drop_level": 65,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],

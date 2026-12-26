@@ -1,36 +1,36 @@
 {
  "_source": "Craft of Exile beta data.json essences",
- "_patch": "0.5.4.1.2",
- "_accessed": "2026-07-05",
+ "_patch": "1.0.1.1",
+ "_accessed": "2026-12-26",
  "essence_types": [
   {
    "id": "Lesser",
-   "label": 5298,
+   "label": 5769,
    "corrupted": false
   },
   {
    "id": "Normal",
-   "label": 5299,
+   "label": 5770,
    "corrupted": false
   },
   {
    "id": "Greater",
-   "label": 5300,
+   "label": 5771,
    "corrupted": false
   },
   {
    "id": "Perfect",
-   "label": 5301,
+   "label": 5772,
    "corrupted": false
   },
   {
    "id": "Corrupted",
-   "label": 5302,
+   "label": 5773,
    "corrupted": false
   },
   {
    "id": "Alloy",
-   "label": 5303,
+   "label": 5774,
    "corrupted": false
   }
  ],
@@ -502,294 +502,310 @@
   {
    "coe_id": 58,
    "item_id": 145,
-   "name": "Lesser Essence of Insulation",
-   "type": 0,
+   "name": "Essence of the Sanguar",
+   "type": 4,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 59,
    "item_id": 146,
-   "name": "Essence of Insulation",
-   "type": 1,
+   "name": "Bloodbound Essence",
+   "type": 4,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 60,
    "item_id": 147,
-   "name": "Greater Essence of Insulation",
-   "type": 2,
+   "name": "Lesser Essence of Insulation",
+   "type": 0,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 61,
    "item_id": 148,
-   "name": "Perfect Essence of Insulation",
-   "type": 3,
+   "name": "Essence of Insulation",
+   "type": 1,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 62,
    "item_id": 149,
-   "name": "Lesser Essence of Thawing",
-   "type": 0,
+   "name": "Greater Essence of Insulation",
+   "type": 2,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 63,
    "item_id": 150,
-   "name": "Essence of Thawing",
-   "type": 1,
+   "name": "Perfect Essence of Insulation",
+   "type": 3,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 64,
    "item_id": 151,
-   "name": "Greater Essence of Thawing",
-   "type": 2,
+   "name": "Lesser Essence of Thawing",
+   "type": 0,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 65,
    "item_id": 152,
-   "name": "Perfect Essence of Thawing",
-   "type": 3,
+   "name": "Essence of Thawing",
+   "type": 1,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 66,
    "item_id": 153,
-   "name": "Lesser Essence of Grounding",
-   "type": 0,
+   "name": "Greater Essence of Thawing",
+   "type": 2,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 67,
    "item_id": 154,
-   "name": "Essence of Grounding",
-   "type": 1,
+   "name": "Perfect Essence of Thawing",
+   "type": 3,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 68,
    "item_id": 155,
-   "name": "Greater Essence of Grounding",
-   "type": 2,
+   "name": "Lesser Essence of Grounding",
+   "type": 0,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 69,
    "item_id": 156,
-   "name": "Perfect Essence of Grounding",
-   "type": 3,
+   "name": "Essence of Grounding",
+   "type": 1,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 70,
    "item_id": 157,
-   "name": "Lesser Essence of Alacrity",
-   "type": 0,
+   "name": "Greater Essence of Grounding",
+   "type": 2,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 71,
    "item_id": 158,
-   "name": "Essence of Alacrity",
-   "type": 1,
+   "name": "Perfect Essence of Grounding",
+   "type": 3,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 72,
    "item_id": 159,
-   "name": "Greater Essence of Alacrity",
-   "type": 2,
+   "name": "Lesser Essence of Alacrity",
+   "type": 0,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 73,
    "item_id": 160,
-   "name": "Perfect Essence of Alacrity",
-   "type": 3,
+   "name": "Essence of Alacrity",
+   "type": 1,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 74,
    "item_id": 161,
-   "name": "Lesser Essence of Opulence",
-   "type": 0,
+   "name": "Greater Essence of Alacrity",
+   "type": 2,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 75,
    "item_id": 162,
-   "name": "Essence of Opulence",
-   "type": 1,
+   "name": "Perfect Essence of Alacrity",
+   "type": 3,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 76,
    "item_id": 163,
-   "name": "Greater Essence of Opulence",
-   "type": 2,
+   "name": "Lesser Essence of Opulence",
+   "type": 0,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 77,
    "item_id": 164,
-   "name": "Perfect Essence of Opulence",
-   "type": 3,
+   "name": "Essence of Opulence",
+   "type": 1,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 78,
    "item_id": 165,
-   "name": "Lesser Essence of Command",
-   "type": 0,
+   "name": "Greater Essence of Opulence",
+   "type": 2,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 79,
    "item_id": 166,
-   "name": "Essence of Command",
-   "type": 1,
+   "name": "Perfect Essence of Opulence",
+   "type": 3,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 80,
    "item_id": 167,
-   "name": "Greater Essence of Command",
-   "type": 2,
+   "name": "Lesser Essence of Command",
+   "type": 0,
    "level": null,
    "restriction": null
   },
   {
    "coe_id": 81,
    "item_id": 168,
+   "name": "Essence of Command",
+   "type": 1,
+   "level": null,
+   "restriction": null
+  },
+  {
+   "coe_id": 82,
+   "item_id": 169,
+   "name": "Greater Essence of Command",
+   "type": 2,
+   "level": null,
+   "restriction": null
+  },
+  {
+   "coe_id": 83,
+   "item_id": 170,
    "name": "Perfect Essence of Command",
    "type": 3,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 82,
-   "item_id": 5049,
+   "coe_id": 84,
+   "item_id": 5202,
    "name": "Runic Alloy",
    "type": 5,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 83,
-   "item_id": 5050,
+   "coe_id": 85,
+   "item_id": 5203,
    "name": "Adaptive Alloy",
    "type": 5,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 84,
-   "item_id": 5051,
+   "coe_id": 86,
+   "item_id": 5204,
    "name": "Protective Alloy",
    "type": 5,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 85,
-   "item_id": 5052,
+   "coe_id": 87,
+   "item_id": 5205,
    "name": "Expansive Alloy",
    "type": 5,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 86,
-   "item_id": 5053,
+   "coe_id": 88,
+   "item_id": 5206,
    "name": "Swift Alloy",
    "type": 5,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 87,
-   "item_id": 5054,
+   "coe_id": 89,
+   "item_id": 5207,
    "name": "Cyclonic Alloy",
    "type": 5,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 88,
-   "item_id": 5055,
+   "coe_id": 90,
+   "item_id": 5208,
    "name": "Prismatic Alloy",
    "type": 5,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 89,
-   "item_id": 5056,
+   "coe_id": 91,
+   "item_id": 5209,
    "name": "Mystic Alloy",
    "type": 5,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 90,
-   "item_id": 5057,
+   "coe_id": 92,
+   "item_id": 5210,
    "name": "Sovereign Alloy",
    "type": 5,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 91,
-   "item_id": 5058,
+   "coe_id": 93,
+   "item_id": 5211,
    "name": "Celestial Alloy",
    "type": 5,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 92,
-   "item_id": 5059,
+   "coe_id": 94,
+   "item_id": 5212,
    "name": "Transcendent Alloy",
    "type": 5,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 93,
-   "item_id": 5060,
+   "coe_id": 95,
+   "item_id": 5213,
    "name": "The Runebinder's Alloy",
    "type": 5,
    "level": null,
    "restriction": null
   },
   {
-   "coe_id": 94,
-   "item_id": 5061,
+   "coe_id": 96,
+   "item_id": 5214,
    "name": "The Runefather's Alloy",
    "type": 5,
    "level": null,

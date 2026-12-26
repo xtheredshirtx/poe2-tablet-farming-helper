@@ -1,9 +1,9 @@
 {
  "metadata": {
   "created": "2026-07-11",
-  "target_patch": "0.5.4b",
+  "target_patch": "1.0.1 Hotfix 5",
   "purpose": "Item-name trade shortcuts for crafting guides.",
-  "verification": "14/14 material names matched exactly in official trade2 items metadata on 2026-07-11."
+  "verification": "19/19 material names matched exactly in official trade2 items metadata on 2026-12-26."
  },
  "materials": [
   {
@@ -18,7 +18,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "omen_of_sinistral_annulment",
@@ -32,7 +32,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "omen_of_sinistral_erasure",
@@ -46,7 +46,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "omen_of_dextral_necromancy",
@@ -60,7 +60,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "omen_of_abyssal_echoes",
@@ -74,7 +74,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "omen_of_light",
@@ -88,7 +88,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "omen_of_whittling",
@@ -100,7 +100,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "omen_of_greater_exaltation",
@@ -112,7 +112,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "omen_of_catalysing_exaltation",
@@ -124,7 +124,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "chaos_orb",
@@ -138,7 +138,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "orb_of_annulment",
@@ -152,7 +152,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "fracturing_orb",
@@ -166,7 +166,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "greater_exalted_orb",
@@ -180,7 +180,7 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
   },
   {
    "id": "perfect_exalted_orb",
@@ -194,7 +194,67 @@
    "notes": "Item-name search shortcut; no stat ID required after exact item name/category is verified.",
    "official_item_group": "currency",
    "verified_by": "official trade2 items metadata exact-name match",
-   "verified_date": "2026-07-11"
+   "verified_date": "2026-12-26"
+  },
+  {
+   "id": "sanguar_resin",
+   "display_name": "Sanguar Resin",
+   "exact_name": "Sanguar Resin",
+   "item_type": "reforging",
+   "used_for": [],
+   "trade_ready": true,
+   "notes": "1.0 Reforging currency: replaces unwanted modifiers with random Fractured ones. Renamed in 1.0.0c. Check the item text for its exact effect.",
+   "official_item_group": "currency",
+   "verified_by": "official trade2 items metadata exact-name match",
+   "verified_date": "2026-12-26"
+  },
+  {
+   "id": "sanguar_thread",
+   "display_name": "Sanguar Thread",
+   "exact_name": "Sanguar Thread",
+   "item_type": "reforging",
+   "used_for": [],
+   "trade_ready": true,
+   "notes": "1.0 Reforging currency: replaces unwanted modifiers with random Fractured ones. Renamed in 1.0.0c. Check the item text for its exact effect.",
+   "official_item_group": "currency",
+   "verified_by": "official trade2 items metadata exact-name match",
+   "verified_date": "2026-12-26"
+  },
+  {
+   "id": "sanguar_oil",
+   "display_name": "Sanguar Oil",
+   "exact_name": "Sanguar Oil",
+   "item_type": "reforging",
+   "used_for": [],
+   "trade_ready": true,
+   "notes": "1.0 Reforging currency: replaces unwanted modifiers with random Fractured ones. Renamed in 1.0.0c. Check the item text for its exact effect.",
+   "official_item_group": "currency",
+   "verified_by": "official trade2 items metadata exact-name match",
+   "verified_date": "2026-12-26"
+  },
+  {
+   "id": "essence_of_the_sanguar",
+   "display_name": "Essence of the Sanguar",
+   "exact_name": "Essence of the Sanguar",
+   "item_type": "essence",
+   "used_for": [],
+   "trade_ready": true,
+   "notes": "Added in 1.0.1. Check the item text for its exact effect.",
+   "official_item_group": "currency",
+   "verified_by": "official trade2 items metadata exact-name match",
+   "verified_date": "2026-12-26"
+  },
+  {
+   "id": "bloodbound_essence",
+   "display_name": "Bloodbound Essence",
+   "exact_name": "Bloodbound Essence",
+   "item_type": "essence",
+   "used_for": [],
+   "trade_ready": true,
+   "notes": "Added in 1.0.1. Check the item text for its exact effect.",
+   "official_item_group": "currency",
+   "verified_by": "official trade2 items metadata exact-name match",
+   "verified_date": "2026-12-26"
   }
  ]
 }

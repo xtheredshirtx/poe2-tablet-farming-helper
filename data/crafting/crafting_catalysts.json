@@ -1,10 +1,10 @@
 {
  "_source": "Craft of Exile beta data.json items (name contains Catalyst)",
- "_patch": "0.5.4.1.2",
- "_accessed": "2026-07-05",
+ "_patch": "1.0.1.1",
+ "_accessed": "2026-12-26",
  "catalysts": [
   {
-   "coe_id": 301,
+   "coe_id": 303,
    "key": "Metadata/Items/Currency/CurrencyJewelQualityAttribute",
    "name": "Refined Adaptive Catalyst",
    "class_id": null,
@@ -13,7 +13,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -23,7 +23,7 @@
    "wiki": "Refined Adaptive Catalyst"
   },
   {
-   "coe_id": 292,
+   "coe_id": 294,
    "key": "Metadata/Items/Currency/CurrencyJewelQualityDefences",
    "name": "Refined Carapace Catalyst",
    "class_id": null,
@@ -32,7 +32,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -42,7 +42,7 @@
    "wiki": "Refined Carapace Catalyst"
   },
   {
-   "coe_id": 297,
+   "coe_id": 299,
    "key": "Metadata/Items/Currency/CurrencyJewelQualityChaos",
    "name": "Refined Chayula's Catalyst",
    "class_id": null,
@@ -51,7 +51,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -61,7 +61,7 @@
    "wiki": "Refined Chayula's Catalyst"
   },
   {
-   "coe_id": 296,
+   "coe_id": 298,
    "key": "Metadata/Items/Currency/CurrencyJewelQualityLightning",
    "name": "Refined Esh's Catalyst",
    "class_id": null,
@@ -70,7 +70,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -80,7 +80,7 @@
    "wiki": "Refined Esh's Catalyst"
   },
   {
-   "coe_id": 290,
+   "coe_id": 292,
    "key": "Metadata/Items/Currency/CurrencyJewelQualityLife",
    "name": "Refined Flesh Catalyst",
    "class_id": null,
@@ -89,7 +89,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -99,7 +99,7 @@
    "wiki": "Refined Flesh Catalyst"
   },
   {
-   "coe_id": 291,
+   "coe_id": 293,
    "key": "Metadata/Items/Currency/CurrencyJewelQualityMana",
    "name": "Refined Neural Catalyst",
    "class_id": null,
@@ -108,7 +108,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -118,7 +118,7 @@
    "wiki": "Refined Neural Catalyst"
   },
   {
-   "coe_id": 302,
+   "coe_id": 304,
    "key": "Metadata/Items/Currency/CurrencyJewelQualityMinion",
    "name": "Refined Necrotic Catalyst",
    "class_id": null,
@@ -127,7 +127,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -137,7 +137,7 @@
    "wiki": "Refined Necrotic Catalyst"
   },
   {
-   "coe_id": 298,
+   "coe_id": 300,
    "key": "Metadata/Items/Currency/CurrencyJewelQualityAttack",
    "name": "Refined Reaver Catalyst",
    "class_id": null,
@@ -146,7 +146,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -156,7 +156,7 @@
    "wiki": "Refined Reaver Catalyst"
   },
   {
-   "coe_id": 299,
+   "coe_id": 301,
    "key": "Metadata/Items/Currency/CurrencyJewelQualityCaster",
    "name": "Refined Sibilant Catalyst",
    "class_id": null,
@@ -165,7 +165,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -175,7 +175,7 @@
    "wiki": "Refined Sibilant Catalyst"
   },
   {
-   "coe_id": 300,
+   "coe_id": 302,
    "key": "Metadata/Items/Currency/CurrencyJewelQualitySpeed",
    "name": "Refined Skittering Catalyst",
    "class_id": null,
@@ -184,7 +184,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -194,7 +194,7 @@
    "wiki": "Refined Skittering Catalyst"
   },
   {
-   "coe_id": 295,
+   "coe_id": 297,
    "key": "Metadata/Items/Currency/CurrencyJewelQualityCold",
    "name": "Refined Tul's Catalyst",
    "class_id": null,
@@ -203,7 +203,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -213,7 +213,7 @@
    "wiki": "Refined Tul's Catalyst"
   },
   {
-   "coe_id": 293,
+   "coe_id": 295,
    "key": "Metadata/Items/Currency/CurrencyJewelQualityPhysical",
    "name": "Refined Uul-Netol's Catalyst",
    "class_id": null,
@@ -222,7 +222,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -232,7 +232,7 @@
    "wiki": "Refined Uul-Netol's Catalyst"
   },
   {
-   "coe_id": 294,
+   "coe_id": 296,
    "key": "Metadata/Items/Currency/CurrencyJewelQualityFire",
    "name": "Refined Xoph's Catalyst",
    "class_id": null,
@@ -241,7 +241,7 @@
    "drop_level": 50,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -251,7 +251,7 @@
    "wiki": "Refined Xoph's Catalyst"
   },
   {
-   "coe_id": 288,
+   "coe_id": 290,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualityAttribute",
    "name": "Adaptive Catalyst",
    "class_id": null,
@@ -260,7 +260,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -270,7 +270,7 @@
    "wiki": "Adaptive Catalyst"
   },
   {
-   "coe_id": 279,
+   "coe_id": 281,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualityDefences",
    "name": "Carapace Catalyst",
    "class_id": null,
@@ -279,7 +279,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -289,7 +289,7 @@
    "wiki": "Carapace Catalyst"
   },
   {
-   "coe_id": 284,
+   "coe_id": 286,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualityChaos",
    "name": "Chayula's Catalyst",
    "class_id": null,
@@ -298,7 +298,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -308,7 +308,7 @@
    "wiki": "Chayula's Catalyst"
   },
   {
-   "coe_id": 283,
+   "coe_id": 285,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualityLightning",
    "name": "Esh's Catalyst",
    "class_id": null,
@@ -317,7 +317,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -327,7 +327,7 @@
    "wiki": "Esh's Catalyst"
   },
   {
-   "coe_id": 277,
+   "coe_id": 279,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualityLife",
    "name": "Flesh Catalyst",
    "class_id": null,
@@ -336,7 +336,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -346,7 +346,7 @@
    "wiki": "Flesh Catalyst"
   },
   {
-   "coe_id": 278,
+   "coe_id": 280,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualityMana",
    "name": "Neural Catalyst",
    "class_id": null,
@@ -355,7 +355,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -365,7 +365,7 @@
    "wiki": "Neural Catalyst"
   },
   {
-   "coe_id": 289,
+   "coe_id": 291,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualityMinion",
    "name": "Necrotic Catalyst",
    "class_id": null,
@@ -374,7 +374,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -384,7 +384,7 @@
    "wiki": "Necrotic Catalyst"
   },
   {
-   "coe_id": 285,
+   "coe_id": 287,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualityAttack",
    "name": "Reaver Catalyst",
    "class_id": null,
@@ -393,7 +393,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -403,7 +403,7 @@
    "wiki": "Reaver Catalyst"
   },
   {
-   "coe_id": 286,
+   "coe_id": 288,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualityCaster",
    "name": "Sibilant Catalyst",
    "class_id": null,
@@ -412,7 +412,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -422,7 +422,7 @@
    "wiki": "Sibilant Catalyst"
   },
   {
-   "coe_id": 287,
+   "coe_id": 289,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualitySpeed",
    "name": "Skittering Catalyst",
    "class_id": null,
@@ -431,7 +431,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -441,7 +441,7 @@
    "wiki": "Skittering Catalyst"
   },
   {
-   "coe_id": 282,
+   "coe_id": 284,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualityCold",
    "name": "Tul's Catalyst",
    "class_id": null,
@@ -450,7 +450,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -460,7 +460,7 @@
    "wiki": "Tul's Catalyst"
   },
   {
-   "coe_id": 280,
+   "coe_id": 282,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualityPhysical",
    "name": "Uul-Netol's Catalyst",
    "class_id": null,
@@ -469,7 +469,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],
@@ -479,7 +479,7 @@
    "wiki": "Uul-Netol's Catalyst"
   },
   {
-   "coe_id": 281,
+   "coe_id": 283,
    "key": "Metadata/Items/Currency/CurrencyJewelleryQualityFire",
    "name": "Xoph's Catalyst",
    "class_id": null,
@@ -488,7 +488,7 @@
    "drop_level": 30,
    "implicit_mod_ids": [],
    "implicits": [],
-   "domain": "SKILLGEM",
+   "domain": "CURRENCY",
    "requirements": null,
    "properties": null,
    "tags": [],

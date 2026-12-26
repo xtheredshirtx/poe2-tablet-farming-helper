@@ -2,10 +2,11 @@
  "metadata": {
   "created": "2026-07-11",
   "game": "Path of Exile 2",
-  "target_patch": "0.5.4b",
+  "target_patch": "1.0.1 Hotfix 5",
   "purpose": "UI-ready trade search presets for gear items. Stat IDs intentionally unverified.",
   "stat_id_policy": "Do not enable one-click stat searches until trade_stat_id is verified against official trade2 metadata or trade UI payload.",
-  "stat_id_verification": "54 modifier rows verified against official trade2 stats metadata on 2026-07-11; 19 rows remain checklist-only (composite/placeholder texts with no exact official match)."
+  "stat_id_verification": "54 modifier rows verified against official trade2 stats metadata on 2026-07-11; 19 rows remain checklist-only (composite/placeholder texts with no exact official match).",
+  "rechecked": "2026-12-26"
  },
  "presets": [
   {
@@ -146,21 +147,6 @@
      "official_text": "#% increased Critical Hit Chance"
     },
     {
-     "label": "Critical Damage Bonus",
-     "stat_text": "+#% to Critical Damage Bonus",
-     "trade_stat_id": "explicit.stat_2694482655",
-     "trade_ready": true,
-     "min_value": null,
-     "max_value": null,
-     "priority": "A",
-     "mod_type": "suffix",
-     "why": "Transcript accepted fractured crit damage bonus.",
-     "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
-     "official_text": "#% to Critical Damage Bonus"
-    },
-    {
      "label": "Attack Speed",
      "stat_text": "#% increased Attack Speed",
      "trade_stat_id": "explicit.stat_681332047",
@@ -209,13 +195,14 @@
     "Add life/resistance manually if item is for wearing"
    ],
    "high_end_mods": [
-    "COUNT 2 of +Projectile Skills, additional projectile chance, Projectile Damage, Attack Speed, Added Physical/Lightning/Cold, Crit Damage",
+    "COUNT 2 of +Projectile Skills, additional projectile chance, Projectile Damage, Attack Speed, Added Physical/Lightning/Cold, Critical Hit Chance",
     "Then AND good defenses/resists if affordable"
    ],
    "avoid_notes": [
     "High-cost RNG craft; do not present as deterministic.",
     "Do not confuse prefix-only Chaos with clean prefix deletion.",
-    "Transcript prices are stale after the stream moment."
+    "Transcript prices are stale after the stream moment.",
+    "Official 1.0.0: Critical Damage Bonus can no longer roll on Gloves; Critical Hit Chance now can."
    ],
    "trade_logic": {
     "must_have_mode": "AND",
@@ -228,8 +215,8 @@
     "https://www.poe2wiki.net/wiki/Omen",
     "https://www.craftofexile.com/?game=poe2"
    ],
-   "patch": "0.5.4b",
-   "last_verified": "2026-07-11",
+   "patch": "1.0.1 Hotfix 5",
+   "last_verified": "2026-12-26",
    "trade_category_note": "Gloves",
    "trade_category_verified": "official trade2 filters metadata 2026-07-11"
   },
@@ -264,41 +251,56 @@
      "official_text": "# to Level of all Minion Skills"
     },
     {
-     "label": "Minion Damage",
-     "stat_text": "Minions deal #% increased Damage",
-     "trade_stat_id": "explicit.stat_1589917703",
+     "label": "Damage for allies",
+     "stat_text": "Allies in your Presence deal #% increased Damage",
+     "trade_stat_id": "explicit.stat_1798257884",
      "trade_ready": true,
      "min_value": null,
      "max_value": null,
      "priority": "S",
-     "mod_type": "unknown",
-     "why": "Primary minion damage scaling.",
+     "mod_type": "prefix",
+     "why": "Sceptres boost minions through this modifier; the old \"Minions deal\" filter matched no Sceptre.",
      "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
-     "official_text": "Minions deal #% increased Damage"
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
+     "official_text": "Allies in your Presence deal #% increased Damage"
     }
    ],
    "optional_mods": [
     {
-     "label": "Minion Attack/Cast Speed",
-     "stat_text": "Minions have #% increased Attack and Cast Speed",
-     "trade_stat_id": "explicit.stat_3091578504",
+     "label": "Attack Speed for allies",
+     "stat_text": "Allies in your Presence have #% increased Attack Speed",
+     "trade_stat_id": "explicit.stat_1998951374",
      "trade_ready": true,
      "min_value": null,
      "max_value": null,
      "priority": "S",
-     "mod_type": "unknown",
-     "why": "Strong DPS/feel modifier.",
+     "mod_type": "suffix",
+     "why": "For attacking minions.",
      "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
-     "official_text": "Minions have #% increased Attack and Cast Speed"
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
+     "official_text": "Allies in your Presence have #% increased Attack Speed"
+    },
+    {
+     "label": "Cast Speed for allies",
+     "stat_text": "Allies in your Presence have #% increased Cast Speed",
+     "trade_stat_id": "explicit.stat_289128254",
+     "trade_ready": true,
+     "min_value": null,
+     "max_value": null,
+     "priority": "S",
+     "mod_type": "suffix",
+     "why": "For casting minions.",
+     "confidence": "confirmed_db",
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
+     "official_text": "Allies in your Presence have #% increased Cast Speed"
     },
     {
      "label": "Spirit",
      "stat_text": "+# to Spirit",
-     "trade_stat_id": "explicit.stat_3981240776",
+     "trade_stat_id": "explicit.stat_3984865854",
      "trade_ready": true,
      "min_value": null,
      "max_value": null,
@@ -306,9 +308,9 @@
      "mod_type": "unknown",
      "why": "Useful if base/mod supports it; verify exact item-class rules.",
      "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
-     "official_text": "# to Spirit"
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
+     "official_text": "#% increased Spirit"
     },
     {
      "label": "Minion Life",
@@ -344,7 +346,7 @@
     "+Minion Skills only, then compare spirit/base/price"
    ],
    "high_end_mods": [
-    "+Minion Skills + Minion Damage + Minion Speed + Spirit/base value"
+    "+Minion Skills + increased Damage for allies + ally Attack/Cast Speed + Spirit"
    ],
    "avoid_notes": [
     "Exact sceptre base/implicit depends on build; do not force one universal base."
@@ -357,8 +359,8 @@
    "source_refs": [
     "https://poe2db.tw/us/Sceptres"
    ],
-   "patch": "0.5.4b",
-   "last_verified": "2026-07-11",
+   "patch": "1.0.1 Hotfix 5",
+   "last_verified": "2026-12-26",
    "trade_category_note": "Sceptre",
    "trade_category_verified": "official trade2 filters metadata 2026-07-11"
   },
@@ -385,7 +387,7 @@
      "min_value": null,
      "max_value": null,
      "priority": "SS",
-     "mod_type": "unknown",
+     "mod_type": "prefix",
      "why": "Usually strongest generic spell scaling.",
      "confidence": "confirmed_db",
      "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
@@ -393,19 +395,34 @@
      "official_text": "# to Level of all Spell Skills"
     },
     {
-     "label": "Spell Damage or Elemental/Chaos Damage",
-     "stat_text": "#% increased Spell Damage",
-     "trade_stat_id": "explicit.stat_2974417149",
+     "label": "Spell Damage (Wands)",
+     "stat_text": "#% more Spell Damage (Wands)",
+     "trade_stat_id": "explicit.stat_586295982",
      "trade_ready": true,
      "min_value": null,
      "max_value": null,
      "priority": "S",
-     "mod_type": "unknown",
-     "why": "Primary damage scaling; exact stat depends on build.",
+     "mod_type": "prefix",
+     "why": "Wands and Staves use separate trade filters: tick the one for your weapon.",
      "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
-     "official_text": "#% increased Spell Damage"
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
+     "official_text": "#% more Spell Damage (Wands)"
+    },
+    {
+     "label": "Spell Damage (Staves)",
+     "stat_text": "#% more Spell Damage (Staves)",
+     "trade_stat_id": "explicit.stat_2886964002",
+     "trade_ready": true,
+     "min_value": null,
+     "max_value": null,
+     "priority": "S",
+     "mod_type": "prefix",
+     "why": "Wands and Staves use separate trade filters: tick the one for your weapon.",
+     "confidence": "confirmed_db",
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
+     "official_text": "#% more Spell Damage (Staves)"
     }
    ],
    "optional_mods": [
@@ -440,19 +457,19 @@
      "official_text": "#% increased Critical Hit Chance for Spells"
     },
     {
-     "label": "Critical Damage Bonus",
-     "stat_text": "+#% to Critical Damage Bonus",
-     "trade_stat_id": "explicit.stat_2694482655",
+     "label": "Critical Spell Damage Bonus",
+     "stat_text": "#% increased Critical Spell Damage Bonus",
+     "trade_stat_id": "explicit.stat_274716455",
      "trade_ready": true,
      "min_value": null,
      "max_value": null,
      "priority": "A",
-     "mod_type": "unknown",
-     "why": "Strong if crit chance is high.",
+     "mod_type": "suffix",
+     "why": "Caster weapons roll the spell version.",
      "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
-     "official_text": "#% to Critical Damage Bonus"
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
+     "official_text": "#% increased Critical Spell Damage Bonus"
     },
     {
      "label": "Mana / Mana Regeneration",
@@ -472,13 +489,13 @@
     {
      "label": "Energy Shield on Focus",
      "stat_text": "+# to maximum Energy Shield",
-     "trade_stat_id": "explicit.stat_3489782002",
-     "trade_ready": true,
+     "trade_stat_id": "UNKNOWN_NEEDS_TRADE2_METADATA_VERIFICATION",
+     "trade_ready": false,
      "min_value": null,
      "max_value": null,
      "priority": "B",
      "mod_type": "unknown",
-     "why": "Defensive value on caster off-hands.",
+     "why": "The Any Caster Weapon category does not include Foci; search Focus separately.",
      "confidence": "confirmed_db",
      "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
      "verified_date": "2026-07-11",
@@ -492,11 +509,12 @@
     "+Skill levels + spell/element damage + cast speed + crit package"
    ],
    "avoid_notes": [
-    "Do not mix attack-only stats into caster presets."
+    "Do not mix attack-only stats into caster presets.",
+    "Official 1.0.0: +Spell levels are now PREFIXES and compete with Spell Damage. New maximums for all Spells: Wand +3, Staff +4, Focus +1; for one Spell type: Wand +4, Staff +5."
    ],
    "trade_logic": {
     "must_have_mode": "COUNT",
-    "must_have_count_min": 1,
+    "must_have_count_min": 2,
     "optional_mode": "COUNT",
     "optional_count_min": 2
    },
@@ -504,8 +522,8 @@
     "https://poe2db.tw/us/Wands",
     "https://poe2db.tw/us/Foci"
    ],
-   "patch": "0.5.4b",
-   "last_verified": "2026-07-11",
+   "patch": "1.0.1 Hotfix 5",
+   "last_verified": "2026-12-26",
    "trade_category_note": "Any Caster Weapon (Focus needs armour.focus separately)",
    "trade_category_verified": "official trade2 filters metadata 2026-07-11"
   },
@@ -557,7 +575,7 @@
     {
      "label": "Attack Speed",
      "stat_text": "#% increased Attack Speed",
-     "trade_stat_id": "explicit.stat_681332047",
+     "trade_stat_id": "explicit.stat_210067635",
      "trade_ready": true,
      "min_value": null,
      "max_value": null,
@@ -565,16 +583,16 @@
      "mod_type": "suffix",
      "why": "Core local DPS scaling.",
      "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
-     "official_text": "#% increased Attack Speed"
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
+     "official_text": "#% increased Attack Speed (Local)"
     }
    ],
    "optional_mods": [
     {
      "label": "Critical Hit Chance",
      "stat_text": "#% increased Critical Hit Chance",
-     "trade_stat_id": "explicit.stat_587431675",
+     "trade_stat_id": "explicit.stat_2375316951",
      "trade_ready": true,
      "min_value": null,
      "max_value": null,
@@ -582,8 +600,8 @@
      "mod_type": "unknown",
      "why": "Strong for crit attack builds.",
      "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
      "official_text": "#% increased Critical Hit Chance"
     },
     {
@@ -604,7 +622,7 @@
     {
      "label": "Accuracy Rating",
      "stat_text": "+# to Accuracy Rating",
-     "trade_stat_id": "explicit.stat_803737631",
+     "trade_stat_id": "explicit.stat_691932474",
      "trade_ready": true,
      "min_value": null,
      "max_value": null,
@@ -612,9 +630,9 @@
      "mod_type": "unknown",
      "why": "Useful if accuracy-starved.",
      "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
-     "official_text": "# to Accuracy Rating"
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
+     "official_text": "# to Accuracy Rating (Local)"
     },
     {
      "label": "Weapon-specific projectile/skill mod",
@@ -638,7 +656,8 @@
     "% physical + flat physical + attack speed + crit chance/damage"
    ],
    "avoid_notes": [
-    "Local DPS is more important than unrelated global damage for most attack weapons."
+    "Local DPS is more important than unrelated global damage for most attack weapons.",
+    "Official 1.0.0: new weapons roll 'increased Critical Hit Chance' (up to 66%) instead of a flat bonus. Older items keep the flat version."
    ],
    "trade_logic": {
     "must_have_mode": "COUNT",
@@ -650,8 +669,8 @@
     "https://poe2db.tw/us/Bows",
     "https://poe2db.tw/us/Modifiers"
    ],
-   "patch": "0.5.4b",
-   "last_verified": "2026-07-11",
+   "patch": "1.0.1 Hotfix 5",
+   "last_verified": "2026-12-26",
    "trade_category_note": "Any Weapon (narrow by hand in the trade UI)",
    "trade_category_verified": "official trade2 filters metadata 2026-07-11"
   },
@@ -718,7 +737,7 @@
     {
      "label": "Attack Speed",
      "stat_text": "#% increased Attack Speed",
-     "trade_stat_id": "explicit.stat_681332047",
+     "trade_stat_id": "explicit.stat_210067635",
      "trade_ready": true,
      "min_value": null,
      "max_value": null,
@@ -726,16 +745,16 @@
      "mod_type": "unknown",
      "why": "Core DPS stat.",
      "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
-     "official_text": "#% increased Attack Speed"
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
+     "official_text": "#% increased Attack Speed (Local)"
     }
    ],
    "optional_mods": [
     {
      "label": "Critical Hit Chance",
      "stat_text": "#% increased Critical Hit Chance",
-     "trade_stat_id": "explicit.stat_587431675",
+     "trade_stat_id": "explicit.stat_2375316951",
      "trade_ready": true,
      "min_value": null,
      "max_value": null,
@@ -743,8 +762,8 @@
      "mod_type": "unknown",
      "why": "Good for crit elemental attack builds.",
      "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
      "official_text": "#% increased Critical Hit Chance"
     },
     {
@@ -784,7 +803,8 @@
     "Multiple flat elemental rolls + attack speed + crit"
    ],
    "avoid_notes": [
-    "Do not recommend fire/cold/lightning equally if build converts/scales only one element."
+    "Do not recommend fire/cold/lightning equally if build converts/scales only one element.",
+    "Official 1.0.0: new weapons roll 'increased Critical Hit Chance' (up to 66%) instead of a flat bonus. Older items keep the flat version."
    ],
    "trade_logic": {
     "must_have_mode": "COUNT",
@@ -796,8 +816,8 @@
     "https://poe2db.tw/us/Bows",
     "https://poe2db.tw/us/Modifiers"
    ],
-   "patch": "0.5.4b",
-   "last_verified": "2026-07-11",
+   "patch": "1.0.1 Hotfix 5",
+   "last_verified": "2026-12-26",
    "trade_category_note": "Any Weapon (narrow by hand in the trade UI)",
    "trade_category_verified": "official trade2 filters metadata 2026-07-11"
   },
@@ -851,7 +871,7 @@
     {
      "label": "Energy Shield",
      "stat_text": "+# to maximum Energy Shield",
-     "trade_stat_id": "explicit.stat_3489782002",
+     "trade_stat_id": "explicit.stat_4052037485",
      "trade_ready": true,
      "min_value": null,
      "max_value": null,
@@ -859,9 +879,9 @@
      "mod_type": "unknown",
      "why": "Build-specific defense.",
      "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
-     "official_text": "# to maximum Energy Shield"
+     "verified_by": "official trade2 text + count-only search on this item type",
+     "verified_date": "2026-12-26",
+     "official_text": "# to maximum Energy Shield (Local)"
     },
     {
      "label": "Elemental Resistances",
@@ -939,8 +959,8 @@
    "source_refs": [
     "https://poe2db.tw/us/Boots"
    ],
-   "patch": "0.5.4b",
-   "last_verified": "2026-07-11",
+   "patch": "1.0.1 Hotfix 5",
+   "last_verified": "2026-12-26",
    "trade_category_note": "Boots",
    "trade_category_verified": "official trade2 filters metadata 2026-07-11"
   },
@@ -1021,21 +1041,6 @@
      "official_text": "# to maximum Life"
     },
     {
-     "label": "Energy Shield",
-     "stat_text": "+# to maximum Energy Shield",
-     "trade_stat_id": "explicit.stat_3489782002",
-     "trade_ready": true,
-     "min_value": null,
-     "max_value": null,
-     "priority": "A",
-     "mod_type": "unknown",
-     "why": "ES defense.",
-     "confidence": "confirmed_db",
-     "verified_by": "official trade2 metadata exact-text match (2026-07-11)",
-     "verified_date": "2026-07-11",
-     "official_text": "# to maximum Energy Shield"
-    },
-    {
      "label": "Mana",
      "stat_text": "+# to maximum Mana",
      "trade_stat_id": "explicit.stat_1050105434",
@@ -1072,7 +1077,8 @@
     "Rarity + chaos resistance + multiple resists + life/ES"
    ],
    "avoid_notes": [
-    "Farming rarity can be bad if it causes deaths or slows clear."
+    "Farming rarity can be bad if it causes deaths or slows clear.",
+    "Rings no longer roll flat Energy Shield (Craft of Exile 1.0.1.1; no Rares listed)."
    ],
    "trade_logic": {
     "must_have_mode": "AND",
@@ -1082,8 +1088,8 @@
    "source_refs": [
     "https://poe2db.tw/us/Rings"
    ],
-   "patch": "0.5.4b",
-   "last_verified": "2026-07-11",
+   "patch": "1.0.1 Hotfix 5",
+   "last_verified": "2026-12-26",
    "trade_category_note": "Ring",
    "trade_category_verified": "official trade2 filters metadata 2026-07-11"
   },
@@ -1223,8 +1229,8 @@
    "source_refs": [
     "https://poe2db.tw/us/Amulets"
    ],
-   "patch": "0.5.4b",
-   "last_verified": "2026-07-11",
+   "patch": "1.0.1 Hotfix 5",
+   "last_verified": "2026-12-26",
    "trade_category_note": "Amulet",
    "trade_category_verified": "official trade2 filters metadata 2026-07-11"
   },
@@ -1350,8 +1356,8 @@
    "source_refs": [
     "https://poe2db.tw/us/Body_Armours"
    ],
-   "patch": "0.5.4b",
-   "last_verified": "2026-07-11",
+   "patch": "1.0.1 Hotfix 5",
+   "last_verified": "2026-12-26",
    "trade_category_note": "Body Armour",
    "trade_category_verified": "official trade2 filters metadata 2026-07-11"
   },
@@ -1510,8 +1516,8 @@
    "source_refs": [
     "https://poe2db.tw/us/Modifiers"
    ],
-   "patch": "0.5.4b",
-   "last_verified": "2026-07-11",
+   "patch": "1.0.1 Hotfix 5",
+   "last_verified": "2026-12-26",
    "trade_category_note": "No single official category - checklist covers armour + jewellery",
    "trade_category_verified": null
   }

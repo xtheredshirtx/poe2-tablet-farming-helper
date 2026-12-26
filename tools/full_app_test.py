@@ -117,47 +117,22 @@ def run():
     check("cost planner save/load", saved and saved[0]["name"] == "Divine Orb")
     USER_PRICES_FILE.unlink()
 
-    # ---- logbook planner ------------------------------------------------
+    # ---- expedition whispers --------------------------------------------
     lb = window.logbook
-    lb.is_boss.setChecked(True); app.processEvents()
-    check("aldurs helper: boss veto", "NO" in lb.verdict.text())
-    lb.is_boss.setChecked(False)
-    lb.is_unique.setChecked(True); app.processEvents()
-    check("aldurs helper: unique veto", "NO" in lb.verdict.text())
-    lb.is_fallen_skies.setChecked(True)
-    lb.rumour_count.setValue(3); app.processEvents()
-    check("aldurs helper: fallen skies exception", "YES" in lb.verdict.text())
-    lb.is_unique.setChecked(False); lb.is_fallen_skies.setChecked(False)
-    exp_juice_rule = store.expedition.get("current_juice_rule", {})
-    check("expedition juice: other-tablet rule stored",
-          exp_juice_rule.get("use_other_tablets")
-          and exp_juice_rule.get("never_use_tablet_type") == "Expedition Tablet")
-    exp_juice_ids = [
-        t["modifier_id"]
-        for t in exp_juice_rule.get("recommended_other_tablet_filters", [])
-    ]
+    check("whispers: all 20 rumours listed", lb.rumours_table.rowCount() == 20)
+    aldur = next(s for s in store.expedition["sagas"] if s["name"] == "Aldur")
+    check("whispers: Aldur's Saga marked not obtainable",
+          aldur["rank"] == "Not obtainable" and not hasattr(lb, "verdict"))
+    rule = store.expedition["current_juice_rule"]
     juice_by_id = {m["id"]: m for m in store.tablet_juice_modifiers}
-    check("expedition juice: mapped filters are current non-expedition rows",
-          len(exp_juice_ids) >= 7
-          and all(i in juice_by_id for i in exp_juice_ids)
-          and all(juice_by_id[i].get("current_game_available", True)
-                  for i in exp_juice_ids)
-          and not any(juice_by_id[i].get("tablet_type") == "Expedition Tablet"
-                      for i in exp_juice_ids))
-    check("expedition juice: legacy tablet setups disabled",
-          all(not s.get("current_game_available", True)
-              and s.get("legacy_removed_from_current_game")
-              for s in store.expedition["tablet_setups"])
-          and not any("Expedition Tablet with" in s["setup"]
-                      for s in store.expedition["tablet_setups"]))
-    meta_juice_rule = next((r for r in store.meta.get("known_gameplay_rules", [])
-                            if r.get("id") == "expedition_juice_means_other_tablets"), None)
-    check("expedition juice: meta rule stored",
-          meta_juice_rule is not None
-          and "other current tablets" in meta_juice_rule.get("rule", ""))
-    check("expedition juice: whispers UI renders rule",
-          "other current tablets" in lb.expedition_juice_summary.text()
-          and lb.expedition_juice_table.rowCount() == len(exp_juice_ids))
+    targets = [t["modifier_id"] for t in rule["recommended_other_tablet_filters"]]
+    check("whispers: recommended modifiers are current and searchable",
+          targets and all(juice_by_id[i]["current_game_available"]
+                          and juice_by_id[i]["trade_ready"] for i in targets)
+          and lb.expedition_juice_table.rowCount() == len(targets))
+    preset_ids = {p["id"] for p in store.tablet_juice_presets}
+    check("whispers: recommended presets exist",
+          all(p["preset_id"] in preset_ids for p in rule["recommended_current_presets"]))
 
     # ---- atlas masters ---------------------------------------------------
     at = window.atlas
@@ -168,6 +143,10 @@ def run():
         node_counts.append(at.nodes_table.rowCount())
     check("atlas master filter (all=%d)" % node_counts[0],
           node_counts[0] == 36 and all(c == 12 for c in node_counts[1:]))
+    node_names = {n["name"] for n in store.atlas["nodes"]}
+    check("atlas: 1.0 options present, removed ones gone",
+          {"Archaic Corruption", "Secrets of the Azmeri", "Contagious Carrion"} <= node_names
+          and not {"Refined Formula", "Eastern Knowledge", "Scarred Lands"} & node_names)
 
     # ---- trade search builder -------------------------------------------
     tb = window.trade
@@ -223,27 +202,25 @@ def run():
     check("settings: league persisted", saved["league"] == "Standard")
     check("settings: trade type persisted (id)", saved["trade_status"] == "available")
     check("settings: budget mode persisted", saved["budget_mode"] == "high")
-    st.league.setCurrentText("Runes of Aldur")
+    st.league.setCurrentText("Conquerors of Wraeclast")
     st.status.setCurrentIndex(st.status.findData("securable"))
     st.mode.setCurrentText("budget")
     app.processEvents()
     saved = json.loads(SETTINGS_FILE.read_text(encoding="utf-8"))
-    check("settings: restored defaults", saved["league"] == "Runes of Aldur"
+    check("settings: restored defaults", saved["league"] == "Conquerors of Wraeclast"
           and saved["trade_status"] == "securable")
 
-    # ---- phase 11: owner rule, no current Expedition Tablets ---------------
+    # ---- Expedition Tablets returned in 0.5.5 ------------------------------
     hub_names = [hub.nav.item(i).text() for i in range(hub.nav.count())]
-    check("expedition rule: tablet hidden from tablet hub",
-          not any("Expedition" in n for n in hub_names), str(hub_names))
+    check("expedition: tablet page present", "Expedition" in hub_names, str(hub_names))
     tab_titles = [window.tabs.tabText(i) for i in range(window.tabs.count())]
     check("whispers: tab renamed", "Expedition Whispers" in tab_titles, str(tab_titles))
     trade_types = [tb.tablet_type.itemText(i) for i in range(tb.tablet_type.count())]
-    check("expedition rule: tablet hidden from trade builder",
-          "Expedition Tablet" not in trade_types, str(trade_types))
-    rule = next((r for r in store.meta.get("known_gameplay_rules", [])
-                 if r.get("id") == "no_current_expedition_tablets"), None)
-    check("expedition rule: known gameplay rule stored",
-          rule is not None and "do not exist" in rule.get("rule", ""))
+    check("expedition: tablet present in trade builder",
+          "Expedition Tablet" in trade_types, str(trade_types))
+    window._goto_tablet_db("Expedition Tablet")
+    check("expedition: dashboard routes to the tablet page",
+          window.tabs.currentWidget() is window.tablets)
     window._goto_tablet_db("Expedition Logbook")
     check("whispers: dashboard routes expedition to whispers tab",
           window.tabs.currentWidget() is window.logbook)
@@ -269,10 +246,27 @@ def run():
           ct.mod_table.horizontalHeaderItem(0).text().startswith("Modifier text"))
 
     # ---- phase 8: conflict resolutions reflected in data ------------------
-    ritual = store.tablets["type_suffixes"]["Ritual Tablet"]
-    reroll = next(m for m in ritual if m["name"] == "Reroll cost")
-    check("conflicts: ritual reroll cost re-enabled (official text)",
-          reroll["trade_ready"] and reroll["confidence"] == "official")
+    # Rolls the trade site stores as negatives must become a negative maximum:
+    # a positive minimum matches nothing (count-only checks, 2026-12-26).
+    for base, name, sid in (
+            ("Ritual Tablet", "of the Dogma", "explicit.stat_2282052746"),
+            ("Ritual Tablet", "of Devotion", "explicit.stat_1345835998"),
+            ("Delirium Tablet", "of the Unending", "explicit.stat_3350944114")):
+        tb.set_tablet_type(base); app.processEvents()
+        row = next(r for r in tb.mod_rows if r.mod["name"] == name)
+        row.min_spin.setValue(25)
+        check("negative rolls: %s" % name,
+              row.stat_filter() == {"id": sid, "disabled": False, "value": {"max": -25}},
+              str(row.stat_filter()))
+        row.min_spin.setValue(0)
+    tb.filter_mode.setCurrentIndex(tb.filter_mode.findText("Best Currency Juice"))
+    tb.set_tablet_type("Ritual Tablet"); app.processEvents()
+    row = next(r for r in tb.mod_rows if r.mod["juice_id"] == "rit_suffix_reroll_cost")
+    row.min_spin.setValue(20)
+    check("negative rolls: juice mode converts too",
+          row.stat_filter()["value"] == {"max": -20})
+    tb.filter_mode.setCurrentIndex(tb.filter_mode.findText("Manual"))
+    tb.tablet_type.setCurrentIndex(0); app.processEvents()
     eternity = next(m for m in store.tablets["type_suffixes"]["Delirium Tablet"]
                     if m["name"] == "of Eternity")
     check("conflicts: eternity duplicate-ID resolved",
@@ -280,8 +274,8 @@ def run():
           and eternity.get("stat_id") == "explicit.stat_3226351972")
     conflicts = store.sources["conflicts"]
     active_conflicts = [c for c in conflicts if c.get("status") != "RESOLVED"]
-    check("conflicts: all source conflicts resolved", len(active_conflicts) == 0,
-          str(active_conflicts))
+    check("conflicts: only the known open ones",
+          {c["id"] for c in active_conflicts} == {"C15", "C16"}, str(active_conflicts))
 
     # ---- phase 9: trade presets + 4-mod tablet rule ------------------------
     preset_names = [tb.preset.itemText(i) for i in range(tb.preset.count())]
@@ -341,22 +335,21 @@ def run():
     # ---- phase 10: tablet juice data pack + trade mode --------------------
     current_juice = [m for m in store.tablet_juice_modifiers
                      if m.get("current_game_available", True)]
-    legacy_exp_juice = [m for m in store.tablet_juice_modifiers
-                        if m.get("tablet_type") == "Expedition Tablet"]
-    check("juice: current modifiers verified, expedition legacy disabled",
-          len(store.tablet_juice_modifiers) == 73
-          and len(current_juice) == 65
-          and all(m.get("trade_ready") for m in current_juice)
-          and len(legacy_exp_juice) == 8
-          and not any(m.get("trade_ready") for m in legacy_exp_juice))
+    check("juice: every current modifier is searchable, retired ones are not",
+          all(m.get("trade_ready") for m in current_juice)
+          and not any(m.get("trade_ready") for m in store.tablet_juice_modifiers
+                      if not m.get("current_game_available", True)))
     with open(DATA_DIR / "tablet_juice_currency_modifiers.csv",
               newline="", encoding="utf-8") as f:
         csv_rows = list(csv.DictReader(f))
-    exp_csv_rows = [r for r in csv_rows if r["tablet_type"] == "Expedition Tablet"]
-    check("juice csv: expedition legacy disabled",
-          len(exp_csv_rows) == 8
-          and not any(r["trade_ready"].lower() == "true" for r in exp_csv_rows)
-          and all("legacy" in r["confidence"] for r in exp_csv_rows))
+    check("juice csv: in sync with the JSON",
+          [r["id"] for r in csv_rows] == [m["id"] for m in store.tablet_juice_modifiers])
+    # a preset minimum above the highest possible roll can never match
+    top = {m["id"]: int(m["roll_range"].rstrip("%").split("-")[-1])
+           for m in current_juice if m["roll_range"].rstrip("%").split("-")[-1].isdigit()}
+    bad = [(p["id"], f["modifier_id"]) for p in store.tablet_juice_presets
+           for f in p["filters"] if (f.get("min") or 0) > top.get(f["modifier_id"], 999)]
+    check("juice: preset minimums are reachable", not bad, str(bad))
     mode_labels = [tb.filter_mode.itemText(i) for i in range(tb.filter_mode.count())]
     check("juice: filter modes present",
           all(x in mode_labels for x in ["Manual", "Best Currency Juice",
@@ -365,8 +358,8 @@ def run():
     tb.filter_mode.setCurrentIndex(tb.filter_mode.findText("Best Currency Juice"))
     tb.tablet_type.setCurrentIndex(0); app.processEvents()
     any_juice_presets = [tb.preset.itemText(i) for i in range(tb.preset.count())]
-    check("juice: expedition preset hidden by owner rule",
-          not any("Expedition" in p for p in any_juice_presets), str(any_juice_presets))
+    check("juice: 'Any' lists only all-tablet presets",
+          not any("Expedition -" in p for p in any_juice_presets), str(any_juice_presets))
     tb.set_tablet_type("Breach Tablet"); app.processEvents()
     juice_presets = [tb.preset.itemText(i) for i in range(tb.preset.count())]
     check("juice: breach preset visible",
@@ -389,7 +382,7 @@ def run():
     # ---- phase 9: sourced craft guides + video ----------------------------
     guides = store.crafting("crafting_guides")
     check("guides: sourced guides loaded (%d)" % len(guides["guides"]),
-          len(guides["guides"]) >= 10)
+          len(guides["guides"]) >= 11)
     check("guides: every guide credits its source",
           all(g.get("source") and g.get("credit") for g in guides["guides"]))
     check("guides: video entry credited",
@@ -399,7 +392,7 @@ def run():
     check("guides: play-in-app button present",
           hasattr(ct, "video_btn") and ct.video_btn.isEnabled())
     check("guides: manifest counts guides",
-          store.crafting("crafting_extraction_manifest")["counts"]["guides"] >= 10)
+          store.crafting("crafting_extraction_manifest")["counts"]["guides"] == len(guides["guides"]))
 
     # ---- phase 13: gear presets + crafting materials -----------------------
     hub = window.trade
@@ -410,7 +403,15 @@ def run():
                         for k in ("must_have_mods", "optional_mods")
                         for m in (p.get(k) or [])
                         if isinstance(m, dict) and m.get("trade_ready"))
-    check("gear: 54 mods verified with official stat IDs", verified_mods == 54)
+    check("gear: 53 mods verified with official stat IDs", verified_mods == 53,
+          str(verified_mods))
+    # global versions of local stats match no weapon at all (searched 2026-12-26)
+    global_only = {"explicit.stat_587431675", "explicit.stat_681332047",
+                   "explicit.stat_803737631"}
+    check("gear: weapon presets use the weapon version of each stat",
+          not any(m["trade_stat_id"] in global_only for p in gear.presets
+                  if p["trade_category"] == "weapon"
+                  for k in ("must_have_mods", "optional_mods") for m in p[k]))
     # marksman gloves preset: verified must-haves -> search enabled
     idx = gear.preset_combo.findText("Projectile / Marksman Gloves")
     if idx < 0:
@@ -479,8 +480,14 @@ def run():
         check("gear: unverified preset starts with search disabled",
               not gear.search_btn.isEnabled())
         check("gear: checklist still available", gear.copy_btn.isEnabled())
+    gear.category.setCurrentText("All"); app.processEvents()
+    gear.preset_combo.setCurrentIndex(gear.preset_combo.findText("Spell Caster Weapon / Focus"))
+    app.processEvents()
+    q = json.loads(gear.preview.toPlainText())["query"]["stats"][0]
+    check("gear: caster preset matches 2 of 3 (wand OR staff damage)",
+          q["type"] == "count" and q["value"]["min"] == 2 and len(q["filters"]) == 3, str(q))
     mats = hub.materials
-    check("materials: 14 verified rows", mats.table.rowCount() == 14
+    check("materials: 19 verified rows", mats.table.rowCount() == 19
           and all(m.get("trade_ready") for m in mats.materials))
     check("gear guide: marksman guide present",
           any("Kolr" in g["title"] for g in guides["guides"]))
@@ -489,26 +496,43 @@ def run():
     check("gear: hub delegates to tablet builder",
           hub.sub.currentIndex() == 0 and hub.tablet_type.currentText() == "Ritual Tablet")
 
-    # ---- phase 14: all-tablet-modifiers merge (per-tablet rule) ------------
+    # ---- 1.0.1 data refresh (tools/refresh_tablets.py) ----------------------
     tj = store.tablets
-    check("mods14: import marker present", "_all_modifiers_import" in tj)
     ts = tj["type_suffixes"]
-    check("mods14: per-tablet counts (deli/abyss/ritual/temple)",
-          len(ts["Delirium Tablet"]) >= 11 and len(ts["Abyss Tablet"]) >= 11
-          and len(ts["Ritual Tablet"]) >= 12 and len(ts["Temple Tablet"]) >= 8)
-    check("mods14: irradiated has NO type suffixes (shared pool only)",
-          len(ts.get("Irradiated Tablet", [])) == 0)
-    new_rows = [r for pool in ([tj["shared_prefixes"], tj["shared_suffixes"]]
-                               + list(ts.values()))
-                for r in pool if "Imported 2026-07-11" in str(r.get("note", ""))]
-    check("mods14: 25 new rows imported", len(new_rows) == 25, str(len(new_rows)))
-    check("mods14: verified rows have explicit ids; unknown rows locked",
-          all((r["trade_ready"] and str(r["stat_id"]).startswith("explicit."))
-              or (not r["trade_ready"]) for r in new_rows))
-    legacy_exp = [r for r in ts["Expedition Tablet"]
-                  if "LEGACY ONLY" in str(r.get("note", ""))]
-    check("mods14: expedition additions legacy-only and never trade-ready",
-          legacy_exp and all(not r["trade_ready"] for r in legacy_exp))
+    expected = {"Expedition Tablet": 13, "Breach Tablet": 7, "Delirium Tablet": 9,
+                "Ritual Tablet": 9, "Irradiated Tablet": 0, "Overseer Tablet": 8,
+                "Abyss Tablet": 9, "Temple Tablet": 7}
+    check("refresh: modifier counts match PoE2DB 1.0 pages",
+          {k: len(v) for k, v in ts.items()} == expected
+          and len(tj["shared_prefixes"]) == 13 and len(tj["shared_suffixes"]) == 11,
+          str({k: len(v) for k, v in ts.items()}))
+    live_rows = tj["shared_prefixes"] + tj["shared_suffixes"] + [
+        r for v in ts.values() for r in v]
+    check("refresh: every tablet modifier has an official stat ID",
+          all(r["trade_ready"] and r["stat_id"].startswith("explicit.stat_")
+              for r in live_rows))
+    check("refresh: retired modifiers kept as history", len(tj["retired_rows"]) >= 8)
+    names = {k: {r["name"] for r in v + tj["shared_prefixes"] + tj["shared_suffixes"]}
+             for k, v in ts.items()}
+    names["Any"] = {r["name"] for r in tj["shared_prefixes"] + tj["shared_suffixes"]}
+    bad = [(p["id"], n) for p in store.trade_presets for n in p["mods"]
+           if n not in names[p["tablet_type"]]]
+    check("refresh: trade presets only name modifiers that exist", not bad, str(bad))
+    uniq = {u["name"]: u for u in tj["uniques"] if u["trade_ready"]}
+    bad = [(s["id"], n) for s in store.strategies if s["tablet_type"] in ts
+           for n in s["best_mods"]
+           if n not in names[s["tablet_type"]] and n not in uniq]
+    check("refresh: strategies only name modifiers that exist", not bad, str(bad))
+    check("refresh: same-name modifiers resolve to their own tablet",
+          "Map Bosses" in store.mod_display_text("of Treasure", "Overseer Tablet")
+          and "Expeditions" in store.mod_display_text("of Treasure", "Expedition Tablet"))
+    stale = [f.name for f in DATA_DIR.glob("*.json")
+             if '"league": "Runes of Aldur"' in f.read_text(encoding="utf-8")]
+    check("refresh: no data file still targets the old league", not stale, str(stale))
+    store.settings["league"] = "Runes of Aldur"; store.save_settings()
+    check("settings: an ended league falls back to the current one",
+          DataStore().settings["league"] == "Conquerors of Wraeclast")
+    store.settings["league"] = "Conquerors of Wraeclast"; store.save_settings()
 
     # ---- phase 16: modifier stacking indicator -----------------------------
     tj16 = store.tablets

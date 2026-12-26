@@ -19,11 +19,9 @@ class AtlasMastersTab(QWidget):
         lay.addWidget(header("Atlas Masters", "h1"))
         lay.addWidget(patch_bar(store.patch_banner()))
         lay.addWidget(dim("Source: PoE2DB Masters of the Atlas (database, not official patch "
-                          "text). Node effects are database-confirmed; Phase 10 resolved "
-                          "the tracked Jado unlock source conflict against PoE2DB quest "
-                          "steps."))
+                          "text), checked against the official 0.5.5 and 1.0.0 notes."))
 
-        rules = QGroupBox("System rules (PoE2DB)")
+        rules = QGroupBox("How it works in 1.0")
         rules_lay = QVBoxLayout(rules)
         for line in store.atlas["system_rules"]:
             lbl = QLabel("• " + line)

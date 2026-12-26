@@ -17,7 +17,7 @@ PoE2 Tablet Farming Helper collects several farming and crafting planning tools 
 - Community best-setup cards for each tablet type, labeled as opinion.
 - Waystone Optimizer with reward/danger tags and patch-disabled guardrails.
 - Crafting tab with base browser, modifier explorer, methods, omens, essences, catalysts, and sourced craft guides.
-- Expedition Whispers tab with whisper/saga rankings, Aldurs helper, and current Expedition juice context.
+- Expedition Whispers tab with rumour, rune and Saga rankings, and which tablets to use for Expedition.
 - Atlas Masters reference with Doryani, Hilda, and Jado node data.
 - Trade Search Builder for tablets, gear presets, and crafting materials.
 - Source Confidence tab showing source history, resolved conflicts, and needs-verification guardrails.
@@ -129,7 +129,7 @@ Current active tablet pages:
 - Irradiated
 - Temple
 
-Expedition Tablets are treated as legacy/stale data for the current game state. Expedition gameplay is handled in the Expedition Whispers tab.
+Data is current for patch 1.0.1 Hotfix 5 (Conquerors of Wraeclast). Expedition Tablets returned in patch 0.5.5 and have their own page again.
 
 ### Waystone Optimizer
 
@@ -152,9 +152,9 @@ Craft of Exile data is third-party data. It is useful, but it should be cross-ch
 
 ### Expedition Whispers
 
-Use this for Expedition-related planning. The current project rule is:
+Use this for Expedition-related planning. In short:
 
-> If a guide says to "juice Expedition," interpret that as other current tablets, map/Waystone setup, Atlas Master support, whispers, and remnant order. Do not interpret it as Expedition Tablets.
+> Use Expedition Tablets on normal maps to farm Logbooks. Grand Expeditions are juiced with Irradiated Tablets, or run without tablets for simple chest runs.
 
 ### Atlas Masters
 

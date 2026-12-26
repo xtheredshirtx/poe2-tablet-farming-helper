@@ -65,13 +65,17 @@ def warn_panel(lines):
     return frame
 
 
-def patch_bar(text):
+def _version_from(banner):
+    """'Patch basis: 1.0.1 Hotfix 5 (posted ...' -> '1.0.1 Hotfix 5'."""
+    return banner.split(": ", 1)[-1].split(" (", 1)[0]
+
+
+def patch_bar(text, version=None):
     row = QFrame()
     lay = QHBoxLayout(row)
     lay.setContentsMargins(0, 0, 0, 0)
-    lay.addWidget(badge("patch", "PATCH 0.5.4b HF3"))
-    lay.addWidget(dim(text))
-    lay.addStretch(1)
+    lay.addWidget(badge("patch", "PATCH " + (version or _version_from(text))))
+    lay.addWidget(dim(text), 1)
     return row
 
 

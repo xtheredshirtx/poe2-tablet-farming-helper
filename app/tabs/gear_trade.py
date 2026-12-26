@@ -2,7 +2,7 @@
 
 Guardrails: one user-triggered POST per search; one-click search uses ONLY
 modifiers whose stat IDs were verified against official trade2 metadata
-(2026-07-11); unverified rows stay visible as a copyable manual checklist.
+(rechecked 2026-12-26); unverified rows stay visible as a copyable manual checklist.
 """
 import json
 import urllib.parse
@@ -120,7 +120,7 @@ class GearPresetsPanel(QWidget):
         root.addWidget(patch_bar(store.patch_banner()))
         root.addWidget(warn_panel([
             "Community/transcript presets (opinion). One-click search uses only "
-            "modifiers verified against official trade2 metadata (2026-07-11); "
+            "modifiers verified against official trade2 metadata (rechecked 2026-12-26); "
             "unverified rows stay on the manual checklist.",
         ]))
 
@@ -136,7 +136,7 @@ class GearPresetsPanel(QWidget):
         controls.addWidget(QLabel("League:"))
         self.league = QComboBox()
         self.league.addItems(store.meta["leagues"])
-        self.league.setCurrentText(store.settings.get("league", "Runes of Aldur"))
+        self.league.setCurrentText(store.settings["league"])
         controls.addWidget(self.league)
         root.addLayout(controls)
 
@@ -246,6 +246,10 @@ class GearPresetsPanel(QWidget):
             self.detail_scroll.setWidget(host)
             self._refresh()
             return
+        # start in the match mode the preset was designed for
+        logic = preset.get("trade_logic") or {}
+        self.match_mode.setCurrentIndex(1 if logic.get("must_have_mode") == "COUNT" else 0)
+        self.count_min.setValue(logic.get("must_have_count_min", 1))
         top = QHBoxLayout()
         top.addWidget(header(preset["display_name"]))
         top.addStretch(1)
@@ -378,7 +382,7 @@ class MaterialsPanel(QWidget):
         root = QVBoxLayout(self)
         root.addWidget(header("Crafting Materials — quick trade searches", "h1"))
         root.addWidget(dim("All %d item names verified against official trade2 items "
-                           "metadata (2026-07-11). Each search is one user-triggered "
+                           "metadata (rechecked 2026-12-26). Each search is one user-triggered "
                            "POST that opens the official site." % len(self.materials)))
         rows = [[m["display_name"], m["item_type"],
                  ", ".join(m.get("used_for") or []) or "-",
@@ -395,7 +399,7 @@ class MaterialsPanel(QWidget):
         controls.addWidget(QLabel("League:"))
         self.league = QComboBox()
         self.league.addItems(store.meta["leagues"])
-        self.league.setCurrentText(store.settings.get("league", "Runes of Aldur"))
+        self.league.setCurrentText(store.settings["league"])
         controls.addWidget(self.league)
         self.search_btn = QPushButton("Open official trade search for selected material")
         self.search_btn.clicked.connect(self._run_search)

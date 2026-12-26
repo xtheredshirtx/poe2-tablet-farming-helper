@@ -25,7 +25,7 @@ class SettingsTab(QWidget):
         grid.addWidget(QLabel("Default league:"), 0, 0)
         self.league = QComboBox()
         self.league.addItems(store.meta["leagues"])
-        self.league.setCurrentText(store.settings.get("league", "Runes of Aldur"))
+        self.league.setCurrentText(store.settings["league"])
         self.league.currentTextChanged.connect(self._save)
         grid.addWidget(self.league, 0, 1)
 

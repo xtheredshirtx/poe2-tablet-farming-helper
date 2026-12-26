@@ -1,5 +1,5 @@
 POE2 TABLET FARMING HELPER - NEW USER GUIDE
-Version covered: 0.10.1-phase15-xp-preset
+Version covered: 1.0.1-phase17
 Project page: https://github.com/xtheredshirtx/poe2-tablet-farming-helper
 Latest releases: https://github.com/xtheredshirtx/poe2-tablet-farming-helper/releases
 
@@ -37,7 +37,7 @@ Use this method if you do not want to install Python.
    https://github.com/xtheredshirtx/poe2-tablet-farming-helper/releases
 
 2. Download the latest Windows ZIP. It will have a name like:
-   POE2TabletFarmingHelper-v0.10.1-phase15-xp-preset-windows.zip
+   POE2TabletFarmingHelper-v1.0.1-phase17-windows.zip
 
 3. Extract the ZIP.
 
@@ -132,15 +132,10 @@ Below that, deeper data is tucked into expandable sections:
 - Full applicable modifier pools.
 - Notes and source warnings.
 
-Important Expedition rule:
+Expedition Tablets:
 
-Expedition Tablets are treated as legacy/stale data for the current game
-state. Expedition gameplay is handled through Expedition Whispers, remnant
-order, map/Waystone setup, Atlas Masters, and other current tablets.
-
-If you see old references to "Expedition Tablet" in older sources, do not
-treat them as current active gameplay unless a future patch confirms they
-returned.
+They returned in patch 0.5.5 and have their own page again. Use them on normal
+maps to farm Logbooks. Grand Expeditions are juiced with Irradiated Tablets.
 
 
 7. WAYSTONE OPTIMIZER
@@ -202,17 +197,14 @@ Use Expedition Whispers for Expedition-related planning.
 This tab includes:
 
 - Whisper/saga rankings from community data.
-- Aldurs decision helper.
-- Current Expedition juice context.
+- Rune priorities and official Expedition changes.
+- Which tablets to use on normal maps and in Grand Expeditions.
 - Remnant and setup notes.
 
 Important:
 
-When a guide says to "juice Expedition," this app interprets that as using
-other current tablets, shared/Irradiated juice, Waystone/map modifiers, Atlas
-Master choices, whispers, and remnant order around Expedition content.
-
-It does not mean using Expedition Tablets.
+Rankings are community opinion. Aldur's Saga is no longer obtainable, so its
+decision helper was removed.
 
 
 10. ATLAS MASTERS
@@ -282,7 +274,7 @@ block it.
 13. EXPERIENCE BOOSTING PRESETS
 -------------------------------
 
-Version 0.10.1 added XP-focused trade presets.
+Version 1.0.1 updates all data to Path of Exile 2 patch 1.0.1 Hotfix 5.
 
 Look for:
 

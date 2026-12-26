@@ -58,3 +58,14 @@ The owner clarified after Phase 10 that **Expedition Tablets do not exist in the
 ## Phase 12 Expedition Juice Interpretation (2026-07-05)
 
 The owner clarified that when current Expedition strategy notes say to "juice Expedition," they may be referring to what to put on other current tablets and maps around Expedition/logbook/whisper content. Current interpretation: use shared current tablet juice, Irradiated/general presets where appropriate, map/waystone modifiers, Atlas Master support, and remnant order. Do not interpret that language as a recommendation to use an Expedition Tablet.
+
+## 1.0.1 update (2026-12-26)
+
+The rows above describe the 0.5.4 research and are kept as history. Current sources:
+
+- Official patch notes (new site): https://pathofexile2.com/community/patch-notes
+- Official 0.5.5 notes: https://www.pathofexile.com/forum/view-thread/4000864
+- Official trade2 metadata, league `Conquerors of Wraeclast`
+- PoE2DB per-tablet, Waystone tier, Atlas Masters and Island Rumours pages
+- Craft of Exile beta data `1.0.1.1`
+- Community opinion: Farm of Exile (23 Dec 2026), ConquestCapped (12-14 Dec 2026)

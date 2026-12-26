@@ -1,7 +1,7 @@
 {
  "_source": "Craft of Exile beta data.json methods.crafting",
- "_patch": "0.5.4.1.2",
- "_accessed": "2026-07-05",
+ "_patch": "1.0.1.1",
+ "_accessed": "2026-12-26",
  "methods": [
   {
    "coe_id": 3,
@@ -193,7 +193,7 @@
    "currency_item": "Orb of Alchemy",
    "handler": "poe2_alchemy",
    "constraints": [
-    "rarity_normal",
+    "rarity_not_rare",
     "can_be_rare"
    ],
    "omens": [
@@ -339,7 +339,7 @@
    "handler": "poe2_annulment",
    "constraints": [
     "rarity_not_normal",
-    "minimum_1_mod"
+    "minimum_1_explicit"
    ],
    "omens": [
     "OmenOnAnnulRemoveTwoMods",
@@ -374,7 +374,7 @@
    "handler": "poe2_fracture",
    "constraints": [
     "rarity_rare",
-    "minimum_4_mods",
+    "minimum_4_explicits",
     "can_be_rare",
     "not_strongbox"
    ],
@@ -419,6 +419,7 @@
    "handler": "artificer",
    "constraints": [
     "socketable_base",
+    "not_bejewelled_base",
     "not_maximum_sockets"
    ],
    "omens": null,
@@ -1138,6 +1139,70 @@
    "reroll_affix_types": null
   },
   {
+   "coe_id": 105,
+   "name": "Yaomac's Orb of Sacrifice",
+   "group": "Temple",
+   "currency_item": "Yaomac's Orb of Sacrifice",
+   "handler": "poe2_yaomac_sacrifice",
+   "constraints": [
+    "is_weapon_or_quiver",
+    "is_corrupted",
+    "rarity_rare",
+    "can_orb_of_sacrifice"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 106,
+   "name": "Kopec's Orb of Sacrifice",
+   "group": "Temple",
+   "currency_item": "Kopec's Orb of Sacrifice",
+   "handler": "poe2_kopec_sacrifice",
+   "constraints": [
+    "is_armour_base",
+    "is_corrupted",
+    "rarity_rare",
+    "can_orb_of_sacrifice"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 107,
+   "name": "Kamasa's Orb of Sacrifice",
+   "group": "Temple",
+   "currency_item": "Kamasa's Orb of Sacrifice",
+   "handler": "poe2_kamasa_sacrifice",
+   "constraints": [
+    "is_jewellery_base",
+    "is_corrupted",
+    "rarity_rare",
+    "can_orb_of_sacrifice"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 108,
+   "name": "Yugul's Orb of Sacrifice",
+   "group": "Temple",
+   "currency_item": "Yugul's Orb of Sacrifice",
+   "handler": "poe2_yugul_sacrifice",
+   "constraints": [
+    "is_jewel_base",
+    "is_corrupted",
+    "rarity_rare",
+    "can_orb_of_sacrifice"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
    "coe_id": 94,
    "name": "Blazing Flux",
    "group": "Fluxes",
@@ -1177,6 +1242,290 @@
    "currency_item": "Void Flux",
    "handler": "poe2_chaos_flux",
    "constraints": null,
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 110,
+   "name": "Crimson Iron",
+   "group": "Marking",
+   "currency_item": "Crimson Iron",
+   "handler": "forgemark",
+   "constraints": [
+    "can_forgemark",
+    "weapon_or_quiver_base",
+    "max_item_level_64"
+   ],
+   "omens": null,
+   "properties": [
+    {
+     "key": "max_item_level",
+     "value": 64
+    }
+   ],
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 111,
+   "name": "Sanguine Iron",
+   "group": "Marking",
+   "currency_item": "Sanguine Iron",
+   "handler": "greater_forgemark",
+   "constraints": [
+    "can_forgemark",
+    "weapon_or_quiver_base"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 112,
+   "name": "Sovereign Iron",
+   "group": "Marking",
+   "currency_item": "Sovereign Iron",
+   "handler": "perfect_forgemark",
+   "constraints": [
+    "can_forgemark",
+    "weapon_or_quiver_base"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 113,
+   "name": "Sanguar Resin",
+   "group": "Marking",
+   "currency_item": "Sanguar Resin",
+   "handler": "upgrade_forgemark",
+   "constraints": [
+    "can_upgrade_forgemark",
+    "weapon_or_quiver_base"
+   ],
+   "omens": null,
+   "properties": [
+    {
+     "key": "max_item_level",
+     "value": 35
+    }
+   ],
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 114,
+   "name": "Scarlet Hide",
+   "group": "Marking",
+   "currency_item": "Scarlet Hide",
+   "handler": "forgemark",
+   "constraints": [
+    "can_forgemark",
+    "armour_or_belt_base",
+    "max_item_level_64"
+   ],
+   "omens": null,
+   "properties": [
+    {
+     "key": "max_item_level",
+     "value": 64
+    }
+   ],
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 115,
+   "name": "Incurable Hide",
+   "group": "Marking",
+   "currency_item": "Incurable Hide",
+   "handler": "greater_forgemark",
+   "constraints": [
+    "can_forgemark",
+    "armour_or_belt_base"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 116,
+   "name": "Undying Hide",
+   "group": "Marking",
+   "currency_item": "Undying Hide",
+   "handler": "perfect_forgemark",
+   "constraints": [
+    "can_forgemark",
+    "armour_or_belt_base"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 117,
+   "name": "Sanguar Thread",
+   "group": "Marking",
+   "currency_item": "Sanguar Thread",
+   "handler": "upgrade_forgemark",
+   "constraints": [
+    "can_upgrade_forgemark",
+    "armour_or_belt_base"
+   ],
+   "omens": null,
+   "properties": [
+    {
+     "key": "max_item_level",
+     "value": 35
+    }
+   ],
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 118,
+   "name": "Vermilion Gold",
+   "group": "Marking",
+   "currency_item": "Vermilion Gold",
+   "handler": "forgemark",
+   "constraints": [
+    "can_forgemark",
+    "amulet_or_ring_base",
+    "max_item_level_64"
+   ],
+   "omens": null,
+   "properties": [
+    {
+     "key": "max_item_level",
+     "value": 64
+    }
+   ],
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 119,
+   "name": "Auric Gold",
+   "group": "Marking",
+   "currency_item": "Auric Gold",
+   "handler": "greater_forgemark",
+   "constraints": [
+    "can_forgemark",
+    "amulet_or_ring_base"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 120,
+   "name": "Eternal Gold",
+   "group": "Marking",
+   "currency_item": "Eternal Gold",
+   "handler": "perfect_forgemark",
+   "constraints": [
+    "can_forgemark",
+    "amulet_or_ring_base"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 121,
+   "name": "Sanguar Oil",
+   "group": "Marking",
+   "currency_item": "Sanguar Oil",
+   "handler": "upgrade_forgemark",
+   "constraints": [
+    "can_upgrade_forgemark",
+    "amulet_or_ring_base"
+   ],
+   "omens": null,
+   "properties": [
+    {
+     "key": "max_item_level",
+     "value": 35
+    }
+   ],
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 122,
+   "name": "Raw Bloodstone",
+   "group": "Marking",
+   "currency_item": "Raw Bloodstone",
+   "handler": "forgemark",
+   "constraints": [
+    "can_forgemark",
+    "jewel_base"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 123,
+   "name": "Bloodvial of Komaki",
+   "group": "Marking",
+   "currency_item": "Bloodvial of Komaki",
+   "handler": "bloodmark_komaki",
+   "constraints": [
+    "can_bloodmark",
+    "weapon_base"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 124,
+   "name": "Bloodvial of Eldra",
+   "group": "Marking",
+   "currency_item": "Bloodvial of Eldra",
+   "handler": "bloodmark_eldra",
+   "constraints": [
+    "can_bloodmark",
+    "armour_base"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 125,
+   "name": "Bloodvial of Rithva",
+   "group": "Marking",
+   "currency_item": "Bloodvial of Rithva",
+   "handler": "bloodmark_rithva",
+   "constraints": [
+    "can_bloodmark",
+    "amulet_or_ring_base"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 126,
+   "name": "Bloodvial of Sevira",
+   "group": "Marking",
+   "currency_item": "Bloodvial of Sevira",
+   "handler": "bloodmark_sevira",
+   "constraints": [
+    "can_bloodmark",
+    "amulet_or_belt_base"
+   ],
+   "omens": null,
+   "properties": null,
+   "reroll_affix_types": null
+  },
+  {
+   "coe_id": 127,
+   "name": "Reforge",
+   "group": "Marking",
+   "currency_item": null,
+   "handler": "reforge",
+   "constraints": [
+    "can_reforge"
+   ],
    "omens": null,
    "properties": null,
    "reroll_affix_types": null
@@ -1272,10 +1621,11 @@
    "handler": "reveal",
    "constraints": [
     "desecration_base",
-    "has_unrevealed",
-    "is_modifiable"
+    "has_unrevealed"
    ],
-   "omens": null,
+   "omens": [
+    "OmenOnAbyssRerollOptions"
+   ],
    "properties": null,
    "reroll_affix_types": null
   }

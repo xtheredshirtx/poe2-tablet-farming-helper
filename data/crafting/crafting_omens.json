@@ -1,252 +1,252 @@
 {
  "_source": "Craft of Exile beta data.json methods.omens",
- "_patch": "0.5.4.1.2",
- "_accessed": "2026-07-05",
+ "_patch": "1.0.1.1",
+ "_accessed": "2026-12-26",
  "omens": [
   {
-   "item_id": 1442,
+   "item_id": 1474,
    "name": "Aldur's Saga",
    "action": "Expedition2LogbookSpecial",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5207
+    "description": 5670
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 1443,
+   "item_id": 1475,
    "name": "Medved's Saga",
    "action": "Expedition2LogbookMedved",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5208
+    "description": 5671
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 1444,
+   "item_id": 1476,
    "name": "Vorana's Saga",
    "action": "Expedition2LogbookVorana",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5209
+    "description": 5672
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 1445,
+   "item_id": 1477,
    "name": "Uhtred's Saga",
    "action": "Expedition2LogbookUhtred",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5210
+    "description": 5673
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 1446,
+   "item_id": 1478,
    "name": "Olroth's Saga",
    "action": "Expedition2LogbookOlroth",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5211
+    "description": 5674
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4415,
+   "item_id": 4542,
    "name": "Omen of Whittling",
    "action": "OmenOnChaosLowestLevelMod",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5212
+    "description": 5675
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4416,
+   "item_id": 4543,
    "name": "Omen of Sinistral Erasure",
    "action": "OmenOnChaosPrefix",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5213
+    "description": 5676
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4417,
+   "item_id": 4544,
    "name": "Omen of Dextral Erasure",
    "action": "OmenOnChaosSuffix",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5214
+    "description": 5677
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4418,
+   "item_id": 4545,
    "name": "Omen of Sinistral Alchemy",
    "action": "OmenOnAlchemyMaximumPrefixes",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5215
+    "description": 5678
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4419,
+   "item_id": 4546,
    "name": "Omen of Dextral Alchemy",
    "action": "OmenOnAlchemyMaximumSuffixes",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5216
+    "description": 5679
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4420,
+   "item_id": 4547,
    "name": "Omen of Sinistral Coronation",
    "action": "OmenOnRegalPrefix",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5217
+    "description": 5680
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4421,
+   "item_id": 4548,
    "name": "Omen of Dextral Coronation",
    "action": "OmenOnRegalSuffix",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5218
+    "description": 5681
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4422,
+   "item_id": 4549,
    "name": "Omen of Corruption",
    "action": "OmenOnVaalRemoveDoNothingOutcome",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5219
+    "description": 5682
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4423,
+   "item_id": 4550,
    "name": "Omen of Greater Exaltation",
    "action": "OmenOnExaltAddTwoMods",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5220
+    "description": 5683
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4424,
+   "item_id": 4551,
    "name": "Omen of Sinistral Exaltation",
    "action": "OmenOnExaltAddPrefixes",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5221
+    "description": 5684
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4425,
+   "item_id": 4552,
    "name": "Omen of Dextral Exaltation",
    "action": "OmenOnExaltAddSuffixes",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5222
+    "description": 5685
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4426,
+   "item_id": 4553,
    "name": "Omen of Greater Annulment",
    "action": "OmenOnAnnulRemoveTwoMods",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5223
+    "description": 5686
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4427,
+   "item_id": 4554,
    "name": "Omen of Sinistral Annulment",
    "action": "OmenOnAnnulRemovePrefixes",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5224
+    "description": 5687
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4428,
+   "item_id": 4555,
    "name": "Omen of Dextral Annulment",
    "action": "OmenOnAnnulRemoveSuffixes",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5225
+    "description": 5688
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4433,
+   "item_id": 4560,
    "name": "Omen of Homogenising Exaltation",
    "action": "OmenOnExaltAddExistingModType",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5226
+    "description": 5689
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4434,
+   "item_id": 4561,
    "name": "Omen of Homogenising Coronation",
    "action": "OmenOnRegalAddExistingModType",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5227
+    "description": 5690
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4438,
+   "item_id": 4565,
    "name": "Omen of the Blessed",
    "action": "OmenOnDivineRerollImplicits",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5228
+    "description": 5691
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4439,
+   "item_id": 4566,
    "name": "Omen of Chaotic Rarity",
    "action": "OmenOnChaosMapItemRarity",
    "constraints": [
@@ -254,12 +254,12 @@
    ],
    "description": {
     "stack": 10,
-    "description": 5229
+    "description": 5692
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4440,
+   "item_id": 4567,
    "name": "Omen of Chaotic Quantity",
    "action": "OmenOnChaosMapPackSize",
    "constraints": [
@@ -267,12 +267,12 @@
    ],
    "description": {
     "stack": 10,
-    "description": 5230
+    "description": 5693
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4441,
+   "item_id": 4568,
    "name": "Omen of Chaotic Monsters",
    "action": "OmenOnChaosMapMonsterRarity",
    "constraints": [
@@ -280,150 +280,156 @@
    ],
    "description": {
     "stack": 10,
-    "description": 5231
+    "description": 5694
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4442,
+   "item_id": 4569,
    "name": "Omen of Chaotic Effectiveness",
    "action": "OmenOnChaosMapMonsterEffectiveness",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5232
+    "description": 5695
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4445,
+   "item_id": 4572,
    "name": "Omen of Sanctification",
    "action": "OmenOnDivineSanctify",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5233
+    "description": 5696
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4446,
+   "item_id": 4573,
    "name": "Omen of Dextral Crystallisation",
    "action": "OmenOnPerfectEssenceSuffix",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5234
+    "description": 5697
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4447,
+   "item_id": 4574,
    "name": "Omen of Sinistral Crystallisation",
    "action": "OmenOnPerfectEssencePrefix",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5235
+    "description": 5698
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4448,
+   "item_id": 4575,
    "name": "Omen of Catalysing Exaltation",
    "action": "OmenOnExaltConsumeQuality",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5236
+    "description": 5699
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4449,
+   "item_id": 4576,
    "name": "Omen of Abyssal Echoes",
    "action": "OmenOnAbyssRerollOptions",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5237
+    "description": 5700
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4450,
+   "item_id": 4577,
    "name": "Omen of the Sovereign",
    "action": "OmenOnAbyssGuarenteeLichTypeMod1",
-   "constraints": null,
+   "constraints": [
+    "weapon_or_jewellery_base"
+   ],
    "description": {
     "stack": 10,
-    "description": 5238
+    "description": 5701
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4451,
+   "item_id": 4578,
    "name": "Omen of the Liege",
    "action": "OmenOnAbyssGuarenteeLichTypeMod2",
-   "constraints": null,
+   "constraints": [
+    "weapon_or_jewellery_base"
+   ],
    "description": {
     "stack": 10,
-    "description": 5239
+    "description": 5702
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4452,
+   "item_id": 4579,
    "name": "Omen of the Blackblooded",
    "action": "OmenOnAbyssGuarenteeLichTypeMod3",
-   "constraints": null,
+   "constraints": [
+    "weapon_or_jewellery_base"
+   ],
    "description": {
     "stack": 10,
-    "description": 5240
+    "description": 5703
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4453,
+   "item_id": 4580,
    "name": "Omen of Putrefaction",
    "action": "OmenOnAbyssVeilAllAndCorrupt",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5241
+    "description": 5704
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4454,
+   "item_id": 4581,
    "name": "Omen of Light",
    "action": "OmenOnAnnulRemoveAbyssMod",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5242
+    "description": 5705
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4455,
+   "item_id": 4582,
    "name": "Omen of Sinistral Necromancy",
    "action": "OmenOnAbyssAddPrefixes",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5243
+    "description": 5706
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   },
   {
-   "item_id": 4456,
+   "item_id": 4583,
    "name": "Omen of Dextral Necromancy",
    "action": "OmenOnAbyssAddSuffixes",
    "constraints": null,
    "description": {
     "stack": 10,
-    "description": 5244
+    "description": 5707
    },
    "effect_text_status": "action id from Craft of Exile; exact in-game text NEEDS VERIFICATION"
   }

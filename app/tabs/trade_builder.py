@@ -21,7 +21,7 @@ from PySide6.QtWidgets import (
 
 from ..widgets import badge, dim, header, patch_bar, rank_chip, warn_panel
 
-USER_AGENT = "POE2FarmingHelper/0.9.1 (unofficial open-source helper; user-initiated searches only)"
+USER_AGENT = "POE2FarmingHelper/1.0.1 (unofficial open-source helper; user-initiated searches only)"
 ANY = "Any"
 MANUAL_PRESET = "Manual (no preset)"
 MODE_MANUAL = "Manual"
@@ -103,7 +103,12 @@ class ModRow(QWidget):
             return None
         entry = {"id": self.mod["stat_id"], "disabled": False}
         if self.min_spin.value() > 0:
-            entry["value"] = {"min": self.min_spin.value()}
+            # e.g. "costs 25% reduced Tribute" is stored by the trade site as
+            # -25 "increased Tribute": at least 25 reduced means max -25.
+            if self.mod.get("trade_value_inverted"):
+                entry["value"] = {"max": -self.min_spin.value()}
+            else:
+                entry["value"] = {"min": self.min_spin.value()}
         return entry
 
 
@@ -156,7 +161,7 @@ class TradeBuilderTab(QWidget):
         grid.addWidget(QLabel("League:"), 3, 0)
         self.league = QComboBox()
         self.league.addItems(store.meta["leagues"])
-        self.league.setCurrentText(store.settings.get("league", "Runes of Aldur"))
+        self.league.setCurrentText(store.settings["league"])
         grid.addWidget(self.league, 3, 1)
         grid.addWidget(QLabel("Tablet type:"), 3, 2)
         self.tablet_type = QComboBox()
@@ -286,6 +291,7 @@ class TradeBuilderTab(QWidget):
             "currency_juice_rating": mod.get("currency_juice_rating"),
             "risk_level": mod.get("risk_level"),
             "trade_filter_kind": mod.get("trade_filter_kind", "explicit_stat"),
+            "trade_value_inverted": mod.get("trade_value_inverted", False),
             "juice_id": mod["id"],
             "best_for": mod.get("best_for", []),
         }

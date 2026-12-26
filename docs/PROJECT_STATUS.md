@@ -4,9 +4,9 @@ PoE2 Tablet Farming Helper is a public work-in-progress prototype.
 
 ## Current Version
 
-- App version: `0.9.1-phase13b-gear-builder`
-- Patch/data basis: Path of Exile 2 `0.5.4b Hotfix 3`
-- Last local test pass before public packaging: `python tools/full_app_test.py` -> `ALL 124 CHECKS PASSED`
+- App version: `1.0.1-phase17`
+- Patch/data basis: Path of Exile 2 `1.0.1 Hotfix 5` (Conquerors of Wraeclast, verified 2026-12-26)
+- Last local test pass before public packaging: `python tools/full_app_test.py` -> `ALL 149 CHECKS PASSED`
 
 ## What Is Implemented
 
@@ -30,7 +30,6 @@ PoE2 Tablet Farming Helper is a public work-in-progress prototype.
 - Official `?q=` trade deep-link behavior is still treated as unverified; the app uses single user-triggered search-creation POSTs instead.
 - Omen effect text and some third-party crafting details still need in-game verification.
 - Craft of Exile data is third-party and can lag behind official patches.
-- The app does not package a standalone executable yet; users run it with Python.
 
 ## Permanent Guardrails
 
@@ -41,8 +40,6 @@ PoE2 Tablet Farming Helper is a public work-in-progress prototype.
 - Unverified rows remain visible but disabled for one-click search.
 - Conflict and source labels should be preserved instead of silently choosing a winner.
 
-## Expedition Rule
+## Expedition
 
-For the current project data, Expedition Tablets are treated as legacy/stale trade metadata. Expedition content is represented through Expedition Whispers, remnant order, map setup, Waystones, Atlas Masters, and other current tablets.
-
-If future Path of Exile 2 patches reintroduce Expedition Tablets, update the data and documentation with dated evidence before enabling those workflows again.
+Expedition Tablets returned in official patch 0.5.5 with a new modifier pool. They have a tablet page and trade searches again. The 0.5.4 modifiers are kept only as retired history.

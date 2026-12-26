@@ -24,7 +24,7 @@ class MainWindow(QMainWindow):
     def __init__(self, store):
         super().__init__()
         self.store = store
-        self.setWindowTitle("%s  —  %s  (v%s, prototype)" % (
+        self.setWindowTitle("%s  —  %s  (v%s)" % (
             store.meta["app_name"], store.meta["patch"]["version"],
             store.meta["app_version"]))
         # Owner target: ~1920-class resolution. Start maximized; layouts fill
@@ -64,7 +64,7 @@ class MainWindow(QMainWindow):
         self.tabs.setCurrentWidget(self.trade)
 
     def _goto_tablet_db(self, tablet_type):
-        # Expedition is no longer a tablet — its page is the whispers KB.
+        # strategies without their own tablet page go to the whispers KB
         if tablet_type not in self.store.tablet_base_names():
             self.tabs.setCurrentWidget(self.logbook)
             return

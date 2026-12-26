@@ -11,6 +11,7 @@ estimates, not official GGG data. Simulation data is not converted.
 """
 import hashlib
 import json
+import re
 from datetime import date
 from pathlib import Path
 
@@ -18,10 +19,10 @@ APP_DIR = Path(__file__).resolve().parent.parent
 RAW_DIR = APP_DIR.parent / "raw_sources" / "craftofexile"
 OUT_DIR = APP_DIR / "data" / "crafting"
 
-COE_PATCH = "4.5.4.1.2"
-COE_PATCH_LABEL = "0.5.4.1.2"
-COE_LEAGUE_LABEL = "Return of the Ancients"
-ACCESS_DATE = "2026-07-05"
+COE_PATCH = "1.0.1.1"
+COE_PATCH_LABEL = "1.0.1.1"
+COE_LEAGUE_LABEL = "Conquerors of Wraeclast"
+ACCESS_DATE = "2026-12-26"
 
 GROUP_TYPES = {1: "prefix", 2: "suffix", 3: "unique", 4: "nemesis", 5: "corrupted"}
 
@@ -67,6 +68,10 @@ def main():
 
     mods_by_id = {m["id"]: m for m in data["mods"]["entries"]}
 
+    def plain(text):
+        """'[Critical|Critical Hit]' -> 'Critical Hit', '[Spell]' -> 'Spell'."""
+        return re.sub(r"\[(?:[^\[\]|]*\|)?([^\[\]|]*)\]", r"\1", text)
+
     def mod_text(mod):
         parts = []
         for stat in mod.get("stats") or []:
@@ -76,7 +81,7 @@ def main():
                 lo, hi = rng[0], rng[1]
                 span = ("%g" % lo) if lo == hi else ("%g-%g" % (lo, hi))
                 text = "%s (%s)" % (text, span)
-            parts.append(str(text))
+            parts.append(plain(str(text)))
         return "; ".join(parts)
 
     # weights: classmods is {class_id: {mod_id: weight}} -> invert per mod
@@ -212,15 +217,15 @@ def main():
         "coe_patch": COE_PATCH,
         "coe_patch_label": COE_PATCH_LABEL,
         "coe_league_label": COE_LEAGUE_LABEL,
-        "league_label_conflict": "Craft of Exile labels the league 'Return of the Ancients' "
-                                 "but the official trade2 API lists 'Runes of Aldur' as the "
-                                 "current league (verified %s). Treat labels separately." % ACCESS_DATE,
+        "league_label_conflict": None,
+        "league_label_note": "Craft of Exile and the official trade2 API both label the current "
+                             "league 'Conquerors of Wraeclast' (verified %s)." % ACCESS_DATE,
         "accessed": ACCESS_DATE,
         "sources": [
             {"name": "Craft of Exile Beta POE2 app shell", "url": "https://beta.craftofexile.com/?game=poe2", "type": "Third-party crafting/data app", "reliability": "Medium/High utility, not official"},
-            {"name": "Craft of Exile Beta POE2 data.json", "url": "https://beta.craftofexile.com/json/poe2/4.5.4.1.2/data.json", "type": "Static data file referenced by the app shell", "reliability": "Medium/High utility, not official"},
-            {"name": "Craft of Exile Beta POE2 english.json", "url": "https://beta.craftofexile.com/json/poe2/4.5.4.1.2/localization/english.json", "type": "Localization file", "reliability": "Medium/High"},
-            {"name": "Craft of Exile Beta POE2 prices.json", "url": "https://beta.craftofexile.com/json/poe2/4.5.4.1.2/prices.json", "type": "Third-party price snapshot", "reliability": "Medium; perishable"},
+            {"name": "Craft of Exile Beta POE2 data.json", "url": "https://beta.craftofexile.com/json/poe2/1.0.1.1/data.json", "type": "Static data file referenced by the app shell", "reliability": "Medium/High utility, not official"},
+            {"name": "Craft of Exile Beta POE2 english.json", "url": "https://beta.craftofexile.com/json/poe2/1.0.1.1/localization/english.json", "type": "Localization file", "reliability": "Medium/High"},
+            {"name": "Craft of Exile Beta POE2 prices.json", "url": "https://beta.craftofexile.com/json/poe2/1.0.1.1/prices.json", "type": "Third-party price snapshot", "reliability": "Medium; perishable"},
             {"name": "Official trade2 leagues metadata", "url": "https://www.pathofexile.com/api/trade2/data/leagues", "type": "Official metadata", "reliability": "High"},
         ],
     }
@@ -282,7 +287,6 @@ def main():
             "Craft of Exile exposes no guide/how-to content; existing sourced community guides are preserved and not overwritten.",
             "Weights are Craft of Exile estimates, not official GGG weights.",
             "Simulation/odds calculations were intentionally not extracted (owner scope).",
-            "League label mismatch: CoE 'Return of the Ancients' vs official 'Runes of Aldur'.",
         ],
     }
     outputs["crafting_extraction_manifest.json"] = manifest

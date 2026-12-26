@@ -11,6 +11,24 @@
  },
  "guides": [
   {
+   "id": "official_1_0_changes",
+   "title": "What changed in 1.0 crafting (read first)",
+   "goal": "Know which older crafting advice no longer applies",
+   "steps": [
+    "Reforging is new: castle materials replace unwanted modifiers with random FRACTURED ones, which stay locked for good.",
+    "Fracturing Orbs now need a Rare item with at least 4 FRACTURABLE modifiers. Desecrated modifiers do not count.",
+    "Wand, Staff and Focus '+Level of Spell Skills' are now prefixes. For all Spells the maximum is Wand +3, Staff +4, Focus +1; for one Spell type it is Wand +4, Staff +5.",
+    "Weapons now roll increased Critical Hit Chance (57-66% at the top tier) instead of a flat bonus.",
+    "Gloves can roll Critical Hit Chance but no longer Critical Damage Bonus.",
+    "The Cremating, Entombing and Electrocuting added-damage modifiers no longer roll on Quivers.",
+    "The cap on item quality is now 50% (previously 40%).",
+    "Patch 1.0.1 added the Essence of the Sanguar and the Bloodbound Essence."
+   ],
+   "source": "https://pathofexile2.com/community/post/683",
+   "credit": "Grinding Gear Games (official patch notes)",
+   "confidence": "official"
+  },
+  {
    "title": "Item anatomy: item level, bases, and mod weights",
    "goal": "Understand what can roll on an item before spending currency",
    "steps": [
@@ -66,6 +84,7 @@
    "title": "Minion sceptre craft (+4 minion skills base)",
    "goal": "High-value minion weapon without praying for the 100-weight roll",
    "steps": [
+    "1.0 WARNING: this guide is from July (0.5.4). +4 Minion Skills is still the top Sceptre prefix at item level 78, but prices are out of date.",
     "BUY a magic base that already has '+4 to Level of all Minion Skills' (weight ~100, ilvl 78+ required) instead of trying to hit it yourself.",
     "Use a Perfect Orb of Augmentation for the second magic prefix (highest tiers only).",
     "Use a Greater Essence of Command to go rare with guaranteed 'Allies in your Presence deal 75-89% increased Damage'.",
@@ -94,6 +113,7 @@
    "title": "Advanced: fracture + omen metacrafting (the minion belt)",
    "goal": "Lock the key mod, then re-roll everything else safely",
    "steps": [
+    "1.0 WARNING: the 1-in-3 trick below no longer works on a 4-modifier item. Fracturing Orbs now require 4 fracturable modifiers, and desecrated modifiers do not count.",
     "A Fracturing Orb locks one random modifier forever on a rare with 4+ mods - a fractured mod survives Chaos and Annulment orbs.",
     "Trick: fracture BEFORE revealing a desecrated mod - unrevealed desecrated mods cannot be fractured, so the fracture odds improve (1 in 3 instead of 1 in 4 in the video's example).",
     "With the key mod fractured (e.g. +2 minion skills), you can Annul freely: failures only remove unlocked mods.",
@@ -169,10 +189,11 @@
     "Projectile Damage",
     "Added Physical Damage",
     "Added Lightning/Cold Damage",
-    "Critical Damage Bonus",
+    "Critical Hit Chance",
     "Evasion/Energy Shield or life/resists"
    ],
    "steps": [
+    "1.0 WARNING: Critical Damage Bonus can no longer roll on Gloves; look for Critical Hit Chance instead. Fracturing Orbs need 4 fracturable modifiers.",
     "Buy/prepare non-corrupted ilvl 82+ gloves.",
     "Socket Kolr's Hunt to enable Marksman modifier pool.",
     "Make rare and reduce junk mods; transcript moved toward a one-mod state before chaos spam.",

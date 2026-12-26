@@ -26,7 +26,7 @@ import re
 from pathlib import Path
 
 TABLETS = Path(__file__).resolve().parent.parent / "data" / "tablets.json"
-VDATE = "2026-07-12"
+VDATE = "2026-12-26"
 
 EVIDENCE = ("community 3x-tablet strats + standard additive stacking mechanics; "
             "not officially confirmed (%s)" % VDATE)
@@ -49,7 +49,7 @@ def classify(text, stat_status):
     t = text.lower()
     if stat_status in ("unknown", "conflict", "duplicate"):
         return "unknown"
-    if "twice" in t or "for 1 second" in t or "for # second" in t:
+    if "twice" in t or "for # second" in t:
         return "unknown"
     if "never" in t or "duplicated" in t or "hunted" in t:
         return "redundant"

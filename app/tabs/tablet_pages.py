@@ -59,7 +59,7 @@ class TabletTypePage(QWidget):
             if not self.strategy.get("trade_ready", True):
                 warnings.append("Trade search is disabled for this tablet until missing data is verified.")
         if base_name == "Temple Tablet":
-            warnings.append("Temple/Vaal Beacon data is experimental and incomplete.")
+            warnings.append("Temple/Vaal Beacon strategy value is still experimental.")
         if warnings:
             lay.addWidget(warn_panel(warnings))
 
@@ -105,6 +105,14 @@ class TabletTypePage(QWidget):
         lay.addWidget(dim(
             "Uses: %s   |   Trade type: %s   |   Confidence: %s"
             % (self.base["uses"], self.base["trade_type"], self.base["confidence"])))
+        bonuses = self.base.get("stack_bonuses")
+        if bonuses:
+            lay.addWidget(QLabel("Using several %ss on one Map (official patch notes):"
+                                 % self.base_name))
+            for line in bonuses:
+                lbl = QLabel("• " + line)
+                lbl.setWordWrap(True)
+                lay.addWidget(lbl)
         return frame
 
     def _best_setup_card(self):
@@ -132,7 +140,7 @@ class TabletTypePage(QWidget):
             ("Confidence: %s" % s["confidence"], "info"),
         ]
         # The game shows modifier TEXT, not names — resolve names to text.
-        mods = [(self.store.mod_display_text(m), "mod") for m in s["best_mods"]]
+        mods = [(self.store.mod_display_text(m, self.base_name), "mod") for m in s["best_mods"]]
         setups = [
             ("Budget: %s" % s["budget_setup"], "white"),
             ("High investment: %s" % s["high_investment_setup"], "white"),
@@ -187,7 +195,7 @@ class TabletTypePage(QWidget):
         host = QWidget()
         lay = QVBoxLayout(host)
         if not self.uniques:
-            lay.addWidget(dim("No unique tablet was listed for this base in the Phase 2 trade metadata."))
+            lay.addWidget(dim("No unique tablet exists for this base."))
             return host
         lay.addWidget(_table(
             ["Unique", "Effect", "Stat IDs", "Rating*", "Confidence"],

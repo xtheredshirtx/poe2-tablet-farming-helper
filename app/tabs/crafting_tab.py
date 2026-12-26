@@ -254,8 +254,8 @@ class CraftingTab(QWidget):
             % (m["coe_patch"], m["coe_patch_label"], m["extraction_date"])))
         lay.addWidget(warn_panel([
             "Weights and any implied odds are Craft of Exile ESTIMATES, not official.",
-            "League label conflict: CoE says '%s' but the official API says 'Runes of Aldur'."
-            % m["coe_league_label"],
+            "Data is for the '%s' league (CoE patch %s)."
+            % (m["coe_league_label"], m["coe_patch_label"]),
             "Simulation / success odds are out of scope by owner decision.",
         ]))
 
@@ -581,7 +581,7 @@ class CraftingTab(QWidget):
             self._video_host = vlay
             lay.addWidget(card)
 
-        lay.addWidget(dim("Written guides below are summarized from the credited video "
+        lay.addWidget(dim("The first guide lists official 1.0 changes. The others are summarized from the credited video "
                           "(community content, not official). Every guide keeps its "
                           "source link."))
         for g in guides["guides"]:
@@ -669,7 +669,7 @@ class CraftingTab(QWidget):
         lay = QVBoxLayout(page)
         lay.addWidget(header("Crafting Source Confidence", "h1"))
         src = self.store.crafting("crafting_sources")
-        lay.addWidget(warn_panel([src["_note"], src["league_label_conflict"]]))
+        lay.addWidget(warn_panel([src["_note"], src["league_label_note"]]))
         lay.addWidget(make_table(
             ["Source", "URL", "Type", "Reliability"],
             [[s["name"], s["url"], s["type"], s["reliability"]]
