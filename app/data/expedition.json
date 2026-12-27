@@ -1,0 +1,230 @@
+{
+ "rankedBy": "Ranks are player opinion from ConquestCapped, 12 December. They change with prices.",
+ "rumours": [
+  {
+   "rumour": "Fallen stars...",
+   "map": "Moor of Fallen Skies",
+   "rank": "S",
+   "gives": "Grand Expedition with buffed Remnants, including a 10-rune one",
+   "note": "Best rumour for Remnants."
+  },
+  {
+   "rumour": "Unknown ruins...",
+   "map": "Exhumed Ruins",
+   "rank": "S",
+   "gives": "Three leylines; blasting all three reveals another region for free",
+   "note": "Activate Sagas before the last leyline."
+  },
+  {
+   "rumour": "Origin of the fall...",
+   "map": "Obscure Island",
+   "rank": "S",
+   "gives": "Olroth: Shattered Triskelion and his uniques",
+   "note": "Needed for the Aberration."
+  },
+  {
+   "rumour": "End of the circle...",
+   "map": "Sprawling Jungle",
+   "rank": "A",
+   "gives": "Medved, the Fallen Seer",
+   "note": "Worth farming."
+  },
+  {
+   "rumour": "Endless cliffs...",
+   "map": "Craggy Peninsula",
+   "rank": "A",
+   "gives": "More item rarity and extra Rogue Exiles",
+   "note": "Strong non-boss rumour."
+  },
+  {
+   "rumour": "Sulphite!",
+   "map": "Scorched Cay",
+   "rank": "A",
+   "gives": "More item rarity and a hidden boss",
+   "note": "Strong non-boss rumour."
+  },
+  {
+   "rumour": "Bleak and awful...",
+   "map": "Barren Atoll",
+   "rank": "A",
+   "gives": "Several extra buried Strongboxes",
+   "note": "1.0 guides rate it well."
+  },
+  {
+   "rumour": "Reflective waters...",
+   "map": "The Fractured Lake",
+   "rank": "A",
+   "gives": "Mirrored Rares and a special ring base",
+   "note": "Also called Lake of Kalandra."
+  },
+  {
+   "rumour": "A good fellow...",
+   "map": "Moment of Zen",
+   "rank": "A",
+   "gives": "The Nameless Seer grants a random unique item",
+   "note": "Lottery, but usually worth it."
+  },
+  {
+   "rumour": "Crazed Chieftain...",
+   "map": "The Jade Isles",
+   "rank": "A",
+   "gives": "Manoki, with a chance at a Lineage Support",
+   "note": "Lost if you die there (1.0.0)."
+  },
+  {
+   "rumour": "Cold as ice...",
+   "map": "Frigid Bluffs",
+   "rank": "B",
+   "gives": "Old Expedition buffs and bosses frozen in ice",
+   "note": "Strong builds only."
+  },
+  {
+   "rumour": "Somethin' fishy...",
+   "map": "Bleached Shoals",
+   "rank": "B",
+   "gives": "Clam chests with Pearlescent Amulets",
+   "note": "When the amulets sell."
+  },
+  {
+   "rumour": "Warm but risky...",
+   "map": "Grazed Prairie",
+   "rank": "B",
+   "gives": "Azmeri Spirits, experience, Beyond and hoards",
+   "note": "Fine all-round zone."
+  },
+  {
+   "rumour": "It's dry at least...",
+   "map": "Sloughed Gully",
+   "rank": "B",
+   "gives": "Several locker chests behind stronger monsters",
+   "note": "1.0.0 fixed blocking Burrower objects here."
+  },
+  {
+   "rumour": "Nothin' to drink...",
+   "map": "Stagnant Basin",
+   "rank": "B",
+   "gives": "Derricks widen your explosions",
+   "note": "Nothing special."
+  },
+  {
+   "rumour": "All that glitters...",
+   "map": "Castaway",
+   "rank": "B",
+   "gives": "All items are converted to gold",
+   "note": "When you need gold."
+  },
+  {
+   "rumour": "The last to fall...",
+   "map": "Mournful Cliffside",
+   "rank": "C",
+   "gives": "Vorana, Last to Fall",
+   "note": "For the quest."
+  },
+  {
+   "rumour": "Wild roaming free...",
+   "map": "Lush Isle",
+   "rank": "C",
+   "gives": "Experience, Coalesced Corruption, totems",
+   "note": "For levelling."
+  },
+  {
+   "rumour": "Almost paradise.",
+   "map": "Untainted Paradise",
+   "rank": "C",
+   "gives": "Extra experience, no item drops",
+   "note": "Only for levelling."
+  },
+  {
+   "rumour": "Stardrinker...",
+   "map": "Secluded Temple",
+   "rank": "D",
+   "gives": "Uhtred; small chance at the Drained Mana Rune",
+   "note": "Rarely worth the Logbook."
+  }
+ ],
+ "sagas": [
+  {
+   "name": "Olroth's Saga",
+   "does": "Guarantees Olroth",
+   "rank": "A",
+   "rule": "Use for Aberration runs."
+  },
+  {
+   "name": "Medved's Saga",
+   "does": "Guarantees Medved",
+   "rank": "B",
+   "rule": "Use when Medved pays; otherwise sell."
+  },
+  {
+   "name": "Vorana's Saga",
+   "does": "Guarantees Vorana",
+   "rank": "C",
+   "rule": "Usually sell."
+  },
+  {
+   "name": "Uhtred's Saga",
+   "does": "Guarantees Uhtred",
+   "rank": "C",
+   "rule": "Usually sell."
+  }
+ ],
+ "tips": [
+  "Farm Logbooks on normal maps: they never drop inside Grand Expeditions.",
+  "Regular maps inside a revealed ocean region always contain an Expedition.",
+  "An active Saga changes which three rumours you see, so cycling Sagas can uncover a better one.",
+  "Click every Remnant and plan the route before placing explosives: 15 in a Grand Expedition.",
+  "Double red flags are Runic Monsters, the ones that drop Logbooks."
+ ],
+ "runes": [
+  "Opulent (chain it first)",
+  "Power (strengthens the other runes)",
+  "Death, Bond, Oath, Soul",
+  "Time; Wisdom while levelling"
+ ],
+ "runeRule": "Remnant bonuses only affect monsters unearthed by later explosives, and the same rune twice does not stack. A Remnant with 7+ slots is worth doing even with average runes.",
+ "avoid": [
+  "Immunity to your main damage type.",
+  "Cyclonic, Volcanic, Electrocuting, Toxic and Celestial runes: dangerous for many builds.",
+  "Stone runes if you deal physical hits, Protective if you fight at range, and Prismatic or Adaptive if you use a single element.",
+  "Expedition Tablets in Grand Expeditions: use Irradiated Tablets there or none."
+ ],
+ "setups": [
+  {
+   "goal": "Logbook farming (normal maps)",
+   "tablet": "Expedition Tablet",
+   "ids": [
+    "explicit.stat_1083387327",
+    "explicit.stat_1640965354"
+   ]
+  },
+  {
+   "goal": "Remnant farming (normal maps)",
+   "tablet": "Expedition Tablet",
+   "ids": [
+    "explicit.stat_3653794255",
+    "explicit.stat_3871299443"
+   ]
+  },
+  {
+   "goal": "Stronger Grand Expeditions",
+   "tablet": "Irradiated Tablet",
+   "ids": [
+    "explicit.stat_2306002879",
+    "explicit.stat_4142653832",
+    "explicit.stat_2065500219",
+    "explicit.stat_588512487"
+   ]
+  }
+ ],
+ "normal": "The only place Logbooks drop. Expedition Tablets and the Expedition Atlas tree apply.",
+ "grand": "Whole-map dig site with 15 explosives and 1-2 region modifiers (up to 3 with The Quest Continues). Needs a Tier 6+ Waystone; Remnant count peaks at Tier 15. Rarity, quantity and difficulty modifiers only improve monsters you unearth. Chests and Remnant rewards stay the same.",
+ "unsure": "Which special maps accept which tablets is not written in the patch notes: check for a red number on the tablet in the Map Device.",
+ "changes": [
+  "0.5.5: Expedition became core content in every league, from Act 4 onwards.",
+  "0.5.5: Expedition Tablets returned with a new modifier pool; stacking up to 4 adds more content.",
+  "0.5.5: Aldur's Saga can only be obtained in the Runes of Aldur league, which has ended.",
+  "1.0.0: Item Rarity from Runic Modifiers is 1/3 of its old value on Normal monsters and 1/2 on Magic monsters.",
+  "1.0.0: Expedition bosses still give full Atlas points (other league bosses were cut to 3).",
+  "1.0.0c: Commanders can bring back Verisium Alloys from Maps that use Expedition Tablets."
+ ]
+}

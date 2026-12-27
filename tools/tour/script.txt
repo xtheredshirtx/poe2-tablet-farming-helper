@@ -1,0 +1,18 @@
+intro|Welcome to Tablet Farming Helper for Path of Exile 2. It helps you pick a farm, buy the right gear, set up your loot filter, and price your items. Here is how it all works.
+install|To install it, run Setup. Windows may warn you, because the app is not signed. Click More info, then Run anyway. After that, it is Next, Install, and Finish.
+dashboard|The app opens on the Dashboard. Pick a way to farm along the bottom. The left side tells you the plan, and what players say it earns. On the right, drag a slider to set the lowest roll you will accept. Then Search trade opens matching tablets in your browser.
+tablets|On the Tablets page, choose a tablet, then what you want to farm. Each choice picks the right rolls for you. To change them, open All rolls. You can save your own mix under a name.
+waystones|Waystones shows which modifiers are worth having. Say what you are after, and cross out what hurts your build. Then tick the modifiers on your Waystone, and the page adds them up.
+expedition|Expedition ranks the rumours. Tick the ones you are offered, and it tells you which to take.
+atlas|On the Atlas page, pick a master and what you are doing. The options that suit you are marked.
+gear|Gear builds a trade search for any kind of item. Start from a ready-made search, or tick the modifiers you want. Set the lowest rolls on the right.
+crafting|Crafting shows what an item can roll at its item level. You also get bases, essences, currency prices, and step by step guides.
+items|The Loot filter page opens your own filter. Every item is listed the way it looks when it drops. Search for one, and click its sound to change it.
+several|To change several at once, tick them, or tick a whole group. Then choose a sound, a size, a beam or colours on the right. You can also drag a sound file from your PC onto an item.
+save|Click Save as a new filter. Your original is never changed. Then choose the new filter in the game, under Options, Game, Item Filter.
+season|When a new season starts, Season puts your old look onto the new filter.
+copy|The price check works while you play. Keep the app running, and your game in a window or windowed fullscreen. Point at an item, and press [Ctrl and C|Control and C]. Or press [Ctrl, Alt and C|Control, Alt, and C], to copy its tiers too.
+popup|The price opens beside it, with the cheapest similar items. What to match lets you change what a similar item must have. Press Escape, or click in the game, to close it.
+recent|Every item you check is kept on the Price check page. Remember that these are asking prices. Items often sell for less.
+settings|Under the gear icon, set your league, how sellers trade, and where the popup opens.
+outro|That is everything. Good luck out there, Exile.

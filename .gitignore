@@ -1,22 +1,16 @@
+build*/
+dist/
+*.user
+.vs/
+.vscode/
+Thumbs.db
+*.log
+# Personal loot filters are never committed.
+*.filter
+# Left from the Python version
 __pycache__/
-*.py[cod]
-*$py.class
-
-.venv/
-venv/
-env/
-ENV/
-
+*.pyc
+*.spec
 settings.json
 user_prices.json
-*.log
-
-.idea/
-.vscode/
-.DS_Store
-Thumbs.db
-
-dist/
-build/
 release_artifacts/
-*.spec

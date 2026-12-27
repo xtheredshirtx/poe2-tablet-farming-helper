@@ -1,0 +1,318 @@
+{
+ "rules": [
+  "Only one Master is active at a time; switch freely before opening a Map.",
+  "Each Master has 12 options in 4 rows; you can pick 4 once the questline is finished, including several from one row.",
+  "Master points are separate from the core Atlas tree.",
+  "Official 1.0.0: the core Atlas tree was rebuilt and now needs 75 points, earned from icon Maps in the Fortress and quest objectives.",
+  "Official 1.0.0: League Pinnacle Bosses give 3 Atlas points (previously 6). Expedition is unchanged."
+ ],
+ "unlocks": [
+  {
+   "master": "Doryani's Science",
+   "first": "Clear a corruption nexus",
+   "then": "Cleanse a Corrupted Nexus, then two more, then kill the Immured Fury."
+  },
+  {
+   "master": "Hilda's Hunting",
+   "first": "Visit Hilda's Campsite slightly south-west of Atlas start",
+   "then": "Talk to Hilda, then kill 4 Great Beasts she marks. Later beasts need Tier 5, 10 and 15 Waystones (community guide)."
+  },
+  {
+   "master": "Jado's Spycraft",
+   "first": "Complete any Anomaly Map",
+   "then": "Then defeat the bosses of The Jade Isles, Sealed Vault, Sacred Reservoir and Derelict Mansion. Since 1.0.0 these Maps are lost if you die in them."
+  }
+ ],
+ "nodes": [
+  {
+   "master": "Jado's Spycraft",
+   "row": 1,
+   "name": "Trove Seekers",
+   "effect": "100% increased amount of Rare Chests; Strongboxes have 100% increased chance to be Unique",
+   "use": "Strongboxes/unique hunting"
+  },
+  {
+   "master": "Jado's Spycraft",
+   "row": 1,
+   "name": "In The Wrong Hands",
+   "effect": "Powerful Map Bosses drop an additional unique item",
+   "use": "Boss/unique farming"
+  },
+  {
+   "master": "Jado's Spycraft",
+   "row": 1,
+   "name": "Unexpected Missions",
+   "effect": "Corrupted Waystones open a random map area on Basic Maps and Maps with 1 additional random modifier",
+   "use": "Layout reroll/risk"
+  },
+  {
+   "master": "Jado's Spycraft",
+   "row": 2,
+   "name": "Unforeseen Threats",
+   "effect": "5% chance on completing Maps for a nearby Anomaly Map to be revealed",
+   "use": "Anomaly access"
+  },
+  {
+   "master": "Jado's Spycraft",
+   "row": 2,
+   "name": "Mysterious Gifts",
+   "effect": "Rare Strongbox Monsters 5% and Unique Monsters 1% chance to drop a Cryptic Key",
+   "use": "Key/strongbox farming"
+  },
+  {
+   "master": "Jado's Spycraft",
+   "row": 2,
+   "name": "Secrets of the Azmeri",
+   "effect": "Killing Possessed monsters Possesses you with one Non-Released Spirit for 2 seconds per 10 empowerment (one Spirit at a time); 50% reduced maximum empowerment of Azmeri Spirits",
+   "use": "Azmeri Spirits",
+   "unsure": "Official notes say 0.5 seconds, PoE2DB says 2."
+  },
+  {
+   "master": "Jado's Spycraft",
+   "row": 3,
+   "name": "Partial Translations",
+   "effect": "Randomly gain 0-40% increased effect of Explicit Modifiers on Tablets",
+   "use": "Tablet scaling"
+  },
+  {
+   "master": "Jado's Spycraft",
+   "row": 3,
+   "name": "Stolen Relics",
+   "effect": "Unique Strongboxes may be Legacy of the Order, dropping a Twilight Reliquary Key",
+   "use": "Strongbox/key farming"
+  },
+  {
+   "master": "Jado's Spycraft",
+   "row": 3,
+   "name": "Long Days",
+   "effect": "20% more chance of Random Extra Content",
+   "use": "General mapping"
+  },
+  {
+   "master": "Jado's Spycraft",
+   "row": 4,
+   "name": "Keen Appraisal",
+   "effect": "50% increased Exceptional Items found",
+   "use": "Exceptional items"
+  },
+  {
+   "master": "Jado's Spycraft",
+   "row": 4,
+   "name": "Untold Histories",
+   "effect": "35% increased chance to find Lineage Supports; Pinnacle Bosses have 50% increased chance to drop Lineage Supports; Pinnacle Bosses take 35% less Damage",
+   "use": "Lineage/pinnacle farming"
+  },
+  {
+   "master": "Jado's Spycraft",
+   "row": 4,
+   "name": "Ancient Activations",
+   "effect": "Powerful Map Bosses have 5% chance to add Ancient Modifiers to a nearby Map",
+   "use": "Ancient map chains"
+  },
+  {
+   "master": "Doryani's Science",
+   "row": 1,
+   "name": "Stitch the Flesh",
+   "effect": "Your Maps have an additional Revival, up to 6",
+   "use": "Safety/progression"
+  },
+  {
+   "master": "Doryani's Science",
+   "row": 1,
+   "name": "Archaic Corruption",
+   "effect": "Monsters released from Essences are Corrupted; 13% chance when Corrupting Essences to Corrupt them an additional time",
+   "use": "Essence farming"
+  },
+  {
+   "master": "Doryani's Science",
+   "row": 1,
+   "name": "Evolutionary Pressure",
+   "effect": "Per Explicit Modifier on the Map: 1% increased Rarity of Items dropped, 2% increased Monster Effectiveness, and Rare Monsters have 3% increased chance of Monster Modifiers",
+   "use": "High-mod mapping"
+  },
+  {
+   "master": "Doryani's Science",
+   "row": 2,
+   "name": "Improved Calibration",
+   "effect": "Waystones have 25% more effect of Prefix or Suffix Modifiers when opening Maps",
+   "use": "Waystone scaling"
+  },
+  {
+   "master": "Doryani's Science",
+   "row": 2,
+   "name": "Disengaged Safeties",
+   "effect": "Map Areas are Irradiated",
+   "use": "Area level/general"
+  },
+  {
+   "master": "Doryani's Science",
+   "row": 2,
+   "name": "Careful Procurement",
+   "effect": "Magic Monster Packs have 35% chance to have an additional Modifier",
+   "use": "Magic monster scaling"
+  },
+  {
+   "master": "Doryani's Science",
+   "row": 3,
+   "name": "Volatile Connection",
+   "effect": "15% chance areas are Cleansed or Corrupted",
+   "use": "Corruption/cleansed mapping"
+  },
+  {
+   "master": "Doryani's Science",
+   "row": 3,
+   "name": "Mechanical Guardians",
+   "effect": "Non-Unique Strongboxes guarded by Constructs; Strongboxes have 2% increased item quantity per modifier",
+   "use": "Strongbox side farming"
+  },
+  {
+   "master": "Doryani's Science",
+   "row": 3,
+   "name": "Hidden Patterns",
+   "effect": "10% chance when completing a Map to make nearby Maps accessible",
+   "use": "Atlas traversal"
+  },
+  {
+   "master": "Doryani's Science",
+   "row": 4,
+   "name": "Dam the River",
+   "effect": "Azmeri Spirits only Possess monsters after reaching maximum empowerment; Azmeri Spirits may Influence Rare monsters",
+   "use": "Spirit control"
+  },
+  {
+   "master": "Doryani's Science",
+   "row": 4,
+   "name": "Remnants of Greatness",
+   "effect": "Map Bosses 20% chance to guard a Precursor Terraformer to change nearby map biome",
+   "use": "Biome control"
+  },
+  {
+   "master": "Doryani's Science",
+   "row": 4,
+   "name": "Head of the Snake",
+   "effect": "Pinnacle Bosses 25% chance to drop an additional Unique; Powerful Map Bosses 5% chance to reveal a nearby Citadel; players may not Revive during Pinnacle Boss encounters",
+   "use": "Pinnacle/boss farming"
+  },
+  {
+   "master": "Hilda's Hunting",
+   "row": 1,
+   "name": "Breeding Season",
+   "effect": "15% increased Rare Monsters; Rare Monsters have 25% increased chance of Monster Modifiers",
+   "use": "General loot/danger"
+  },
+  {
+   "master": "Hilda's Hunting",
+   "row": 1,
+   "name": "Mighty Prey",
+   "effect": "25% chance to upgrade Map Bosses to Powerful Map Bosses",
+   "use": "Boss/unique farming"
+  },
+  {
+   "master": "Hilda's Hunting",
+   "row": 1,
+   "name": "Contagious Carrion",
+   "effect": "Essences have 25% chance to transfer to a random Unique Monster when the Essence Monster is slain",
+   "use": "Essence farming"
+  },
+  {
+   "master": "Hilda's Hunting",
+   "row": 2,
+   "name": "Dangerous Game",
+   "effect": "Rogue Exiles have 20% chance to flee to adjacent Map and upgrade equipment",
+   "use": "Rogue Exile chain"
+  },
+  {
+   "master": "Hilda's Hunting",
+   "row": 2,
+   "name": "Soul Eaters",
+   "effect": "Map Bosses have 2% increased Effectiveness per 100 Power of monsters slain in the area",
+   "use": "Boss risk/reward"
+  },
+  {
+   "master": "Hilda's Hunting",
+   "row": 2,
+   "name": "Will of the Draiocht",
+   "effect": "Azmeri Spirits cannot Possess Rare Monsters",
+   "use": "Spirit control"
+  },
+  {
+   "master": "Hilda's Hunting",
+   "row": 3,
+   "name": "Call of the Spirits",
+   "effect": "Possessed Unique Monsters have 0.5% chance per empowerment to Release Spirits on death",
+   "use": "Spirit/boss chains"
+  },
+  {
+   "master": "Hilda's Hunting",
+   "row": 3,
+   "name": "Ancient Inscriptions",
+   "effect": "8% increased effect of Explicit Modifiers on Tablets for each type of Tablet affecting Map area",
+   "use": "Tablet scaling"
+  },
+  {
+   "master": "Hilda's Hunting",
+   "row": 3,
+   "name": "Lethal Adaptation",
+   "effect": "40% increased Effectiveness of Unique Monsters with Modifiers",
+   "use": "Boss danger/reward"
+  },
+  {
+   "master": "Hilda's Hunting",
+   "row": 4,
+   "name": "Patient Battue",
+   "effect": "25% chance 1 Rare Monster is replaced by a random Map Boss; 5% chance 3 additional Rare Monsters are replaced by random Map Bosses",
+   "use": "Boss density"
+  },
+  {
+   "master": "Hilda's Hunting",
+   "row": 4,
+   "name": "Gutting and Skinning",
+   "effect": "Pinnacle Bosses may be scavenged for 5% chance at additional Unique; Unique monsters 1% chance to be scavenged for Unique",
+   "use": "Unique farming"
+  },
+  {
+   "master": "Hilda's Hunting",
+   "row": 4,
+   "name": "Claimed Territories",
+   "effect": "Overlord's Influence and Overlord's Domain Atlas passives have 45% chance to add twice as much content",
+   "use": "Atlas content scaling"
+  }
+ ],
+ "plans": [
+  {
+   "name": "Expedition / Grand Expeditions",
+   "focus": "Doryani Stitch the Flesh",
+   "why": "Extra revive. The old Expedition options (Refined Formula, Eastern Knowledge, Scarred Lands) no longer exist."
+  },
+  {
+   "name": "Essences",
+   "focus": "Doryani Archaic Corruption or Hilda Contagious Carrion",
+   "why": "The two Essence options added since 0.5.4"
+  },
+  {
+   "name": "Ritual",
+   "focus": "Jado Partial Translations; Doryani for map juice",
+   "why": "Up to 40% stronger tablet modifiers"
+  },
+  {
+   "name": "League start / climbing tiers",
+   "focus": "Hilda Breeding Season and Mighty Prey",
+   "why": "Fastest questline; more Rares and Powerful Map Bosses"
+  },
+  {
+   "name": "Boss / Overseer",
+   "focus": "Hilda Mighty Prey/Patient Battue; Jado In The Wrong Hands; Doryani Head of the Snake",
+   "why": "Direct boss and unique rewards"
+  },
+  {
+   "name": "Tablet scaling",
+   "focus": "Jado Partial Translations (one stacked type) or Hilda Ancient Inscriptions (mixed types)",
+   "why": "Hilda's bonus grows with each different tablet type"
+  },
+  {
+   "name": "Waystone sustain / safety",
+   "focus": "Doryani Stitch the Flesh / Improved Calibration",
+   "why": "Extra revive and stronger Waystone modifiers"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "searches": [
+  {
+   "name": "Movement speed boots",
+   "kind": "Boots",
+   "picks": [
+    "2250533757"
+   ],
+   "needed": 1,
+   "note": "Movement speed first, then resistances.",
+   "totals": {
+    "pseudo_total_elemental_resistance": 40
+   }
+  },
+  {
+   "name": "Rarity ring with resistances",
+   "kind": "Rings",
+   "picks": [
+    "3917489142"
+   ],
+   "needed": 1,
+   "note": "Do not give up survival for rarity: dying costs more.",
+   "totals": {
+    "pseudo_total_elemental_resistance": 30
+   },
+   "only": [
+    "3917489142"
+   ]
+  },
+  {
+   "name": "Cheap resistances, any slot",
+   "kind": "Any gear worn for defence",
+   "picks": [
+    "2923486259"
+   ],
+   "needed": 1,
+   "note": "Pick one slot on the left once you know which piece you are replacing.",
+   "totals": {
+    "pseudo_total_elemental_resistance": 70
+   }
+  },
+  {
+   "name": "Skill level and Spirit amulet",
+   "kind": "Amulets",
+   "picks": [
+    "3981240776",
+    "124131830",
+    "3299347043",
+    "3917489142"
+   ],
+   "needed": 2,
+   "note": "Swap the skill level for the kind your build uses."
+  },
+  {
+   "name": "Body armour with Spirit",
+   "kind": "Body armours",
+   "picks": [
+    "3981240776",
+    "3299347043",
+    "2923486259"
+   ],
+   "needed": 2,
+   "note": "Add a defence total for the type your build uses."
+  },
+  {
+   "name": "Projectile gloves",
+   "kind": "Gloves",
+   "picks": [
+    "1202301673",
+    "1347539079",
+    "1839076647",
+    "3032590688",
+    "681332047",
+    "587431675"
+   ],
+   "needed": 2,
+   "note": "The projectile chance and damage come from Kolr's Hunt gloves. Critical Damage no longer rolls on Gloves."
+  },
+  {
+   "name": "High physical damage weapon",
+   "kind": "Any attack weapon",
+   "picks": [
+    "1509134228",
+    "1940865751",
+    "210067635",
+    "2375316951"
+   ],
+   "needed": 3,
+   "note": "Choose your weapon type on the left, then set a physical damage a second."
+  },
+  {
+   "name": "Elemental attack weapon",
+   "kind": "Any attack weapon",
+   "picks": [
+    "3336890334",
+    "1037193709",
+    "709508406",
+    "210067635",
+    "2375316951"
+   ],
+   "needed": 3,
+   "note": "Keep only the elements your build uses."
+  },
+  {
+   "name": "Spell weapon",
+   "kind": "Any wand, staff or sceptre",
+   "picks": [
+    "124131830",
+    "2886964002",
+    "2891184298",
+    "737908626",
+    "274716455"
+   ],
+   "needed": 3,
+   "note": "For one spell type, use that level roll instead: it goes one higher."
+  },
+  {
+   "name": "Minion sceptre",
+   "kind": "Sceptres",
+   "picks": [
+    "2162097452",
+    "1798257884",
+    "1998951374",
+    "289128254",
+    "3984865854"
+   ],
+   "needed": 2,
+   "note": "Minion skill levels first, then compare Spirit and price."
+  }
+ ]
+}

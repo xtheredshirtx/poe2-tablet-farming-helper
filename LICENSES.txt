@@ -1,0 +1,12 @@
+Tablet Farming Helper uses these open-source libraries as separate DLL files:
+
+Qt 6 (The Qt Company and contributors), GNU LGPL version 3
+  https://www.qt.io/licensing/  Source: https://download.qt.io/official_releases/qt/
+FFmpeg, GNU LGPL version 2.1 or later
+  https://ffmpeg.org/legal.html  Source: https://ffmpeg.org/download.html
+
+You may replace these DLLs with your own compatible builds.
+The licence texts are in the "licenses" folder. LGPL version 3 adds to GNU GPL version 3, so both are there.
+Qt also contains code from others: https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+This product isn't affiliated with or endorsed by Grinding Gear Games in any way.

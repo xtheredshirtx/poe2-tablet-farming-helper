@@ -1,0 +1,479 @@
+{
+ "goals": [
+  {
+   "name": "Logbooks",
+   "tablet": "Expedition Tablet",
+   "about": "Farm Logbooks on normal maps. Not for Grand Expeditions, which want Irradiated Tablets.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "of Knowledge",
+     "least": 20
+    },
+    {
+     "name": "of Runes",
+     "least": 20
+    },
+    {
+     "name": "of Remnants",
+     "least": 35
+    },
+    {
+     "name": "Breeding",
+     "least": 6
+    }
+   ]
+  },
+  {
+   "name": "Tougher, richer Remnants",
+   "tablet": "Expedition Tablet",
+   "about": "More Remnants and runes to chain, for builds that can take them.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "of Remnants",
+     "least": 30
+    },
+    {
+     "name": "of Ancient Fiends",
+     "least": 25
+    },
+    {
+     "name": "of Twins",
+     "least": 30
+    },
+    {
+     "name": "of Power",
+     "least": 15
+    }
+   ]
+  },
+  {
+   "name": "Ritual omens",
+   "tablet": "Ritual Tablet",
+   "about": "More omens on offer, with cheaper or extra rerolls to find them.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "of Omens",
+     "least": 50
+    },
+    {
+     "name": "of Prayers",
+     "least": 1
+    },
+    {
+     "name": "of the Dogma",
+     "least": 20
+    },
+    {
+     "name": "of Devotion",
+     "least": 20
+    }
+   ]
+  },
+  {
+   "name": "Ritual tribute",
+   "tablet": "Ritual Tablet",
+   "about": "More tribute to spend on every altar.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "of Sacrifice",
+     "least": 25
+    },
+    {
+     "name": "of the Dogma",
+     "least": 25
+    },
+    {
+     "name": "of the Cult",
+     "least": 25
+    },
+    {
+     "name": "Breeding",
+     "least": 6
+    }
+   ]
+  },
+  {
+   "name": "Hiveblood and Wombgifts",
+   "tablet": "Breach Tablet",
+   "about": "What the 1.0 Breach guides farm first.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "of the Flow",
+     "least": 40
+    },
+    {
+     "name": "of the Form",
+     "least": 40
+    },
+    {
+     "name": "of the Flesh",
+     "least": 20
+    },
+    {
+     "name": "of the Invasion",
+     "least": 1
+    }
+   ]
+  },
+  {
+   "name": "Breach density",
+   "tablet": "Breach Tablet",
+   "about": "As many monsters as possible in each Breach.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "of the Horde",
+     "least": 12
+    },
+    {
+     "name": "of the Invasion",
+     "least": 2
+    },
+    {
+     "name": "Breeding",
+     "least": 6
+    },
+    {
+     "name": "Brimming",
+     "least": 30
+    }
+   ]
+  },
+  {
+   "name": "Simulacrum splinters",
+   "tablet": "Delirium Tablet",
+   "about": "The splinter tablet from the 1.0 Delirium guides.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "of the Simulacrum",
+     "least": 20
+    },
+    {
+     "name": "of Mirrors",
+     "least": 20
+    },
+    {
+     "name": "Brimming",
+     "least": 25
+    },
+    {
+     "name": "Abounding",
+     "least": 15
+    }
+   ]
+  },
+  {
+   "name": "Longer fog",
+   "tablet": "Delirium Tablet",
+   "about": "Keep the fog up while you clear a slow or large map.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "of Persecution",
+     "least": 25
+    },
+    {
+     "name": "of the Unending",
+     "least": 25
+    },
+    {
+     "name": "of Eternity",
+     "least": 10
+    },
+    {
+     "name": "of Freeze Time",
+     "least": 3
+    }
+   ]
+  },
+  {
+   "name": "More Abysses",
+   "tablet": "Abyss Tablet",
+   "about": "Extra Abysses, and more rares out of each.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "of Schisms",
+     "least": 20
+    },
+    {
+     "name": "of Hollows",
+     "least": 1
+    },
+    {
+     "name": "of Champions",
+     "least": 2
+    },
+    {
+     "name": "Breeding",
+     "least": 5
+    }
+   ]
+  },
+  {
+   "name": "Abyss rewards",
+   "tablet": "Abyss Tablet",
+   "about": "Better pits and more Desecrated Currency.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "of Treasures"
+    },
+    {
+     "name": "of Ossification",
+     "least": 20
+    },
+    {
+     "name": "of Champions",
+     "least": 2
+    },
+    {
+     "name": "of the Horde",
+     "least": 25
+    }
+   ]
+  },
+  {
+   "name": "Boss loot",
+   "tablet": "Overseer Tablet",
+   "about": "Rarity, quantity and Waystones from map bosses.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "of Treasure",
+     "least": 50
+    },
+    {
+     "name": "of Hoards",
+     "least": 18
+    },
+    {
+     "name": "of Pathways",
+     "least": 25
+    },
+    {
+     "name": "Collector's",
+     "least": 10
+    }
+   ]
+  },
+  {
+   "name": "Boss experience",
+   "tablet": "Overseer Tablet",
+   "about": "For levelling on bosses.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "of Conquering",
+     "least": 40
+    },
+    {
+     "name": "Elevated",
+     "least": 12
+    },
+    {
+     "name": "Breeding",
+     "least": 5
+    },
+    {
+     "name": "Brimming",
+     "least": 25
+    }
+   ]
+  },
+  {
+   "name": "Vaal Beacon crystals",
+   "tablet": "Temple Tablet",
+   "about": "Extra crystals are what guides look for. What this is worth is still debated.",
+   "needed": 1,
+   "rolls": [
+    {
+     "name": "Vaal Beacon extra crystal",
+     "least": 5
+    },
+    {
+     "name": "Vaal Beacon extra pack",
+     "least": 1
+    },
+    {
+     "name": "Vaal Beacon pack size",
+     "least": 10
+    },
+    {
+     "name": "Vaal Beacon additional monsters",
+     "least": 25
+    }
+   ]
+  },
+  {
+   "name": "Vaal Beacon chests",
+   "tablet": "Temple Tablet",
+   "about": "Rare chests and dense packs around the beacons.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "Vaal Beacon rare chests",
+     "least": 50
+    },
+    {
+     "name": "Vaal Beacon extra pack chance",
+     "least": 50
+    },
+    {
+     "name": "Vaal Beacon pack size",
+     "least": 25
+    },
+    {
+     "name": "Vaal Beacon additional monsters",
+     "least": 40
+    }
+   ]
+  },
+  {
+   "name": "Currency",
+   "tablet": "Any",
+   "about": "The best rolls for general currency on any map.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "Breeding",
+     "least": 5
+    },
+    {
+     "name": "Brimming",
+     "least": 25
+    },
+    {
+     "name": "of Undertaking",
+     "least": 1
+    },
+    {
+     "name": "of the Cartographer",
+     "least": 30
+    }
+   ]
+  },
+  {
+   "name": "Safe currency",
+   "tablet": "Any",
+   "about": "Good rolls that do not make the map more dangerous.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "Breeding",
+     "least": 6
+    },
+    {
+     "name": "Abounding",
+     "least": 18
+    },
+    {
+     "name": "Collector's",
+     "least": 10
+    },
+    {
+     "name": "of the Cartographer",
+     "least": 35
+    }
+   ]
+  },
+  {
+   "name": "High risk, high reward",
+   "tablet": "Any",
+   "about": "Only for strong builds. Harder monsters that drop more.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "Challenger's",
+     "least": 13
+    },
+    {
+     "name": "of Undertaking",
+     "least": 1
+    },
+    {
+     "name": "Brimming",
+     "least": 30
+    },
+    {
+     "name": "Breeding",
+     "least": 6
+    }
+   ]
+  },
+  {
+   "name": "Magic find",
+   "tablet": "Any",
+   "about": "Item rarity, monster rarity and enough monsters to use them on.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "Collector's",
+     "least": 10
+    },
+    {
+     "name": "Abounding",
+     "least": 15
+    },
+    {
+     "name": "Breeding",
+     "least": 5
+    },
+    {
+     "name": "Brimming",
+     "least": 25
+    }
+   ]
+  },
+  {
+   "name": "Keep finding Waystones",
+   "tablet": "Any",
+   "about": "For when you keep running out of maps.",
+   "needed": 1,
+   "rolls": [
+    {
+     "name": "of the Cartographer",
+     "least": 35
+    },
+    {
+     "name": "Breeding",
+     "least": 6
+    },
+    {
+     "name": "Brimming",
+     "least": 30
+    }
+   ]
+  },
+  {
+   "name": "Experience",
+   "tablet": "Any",
+   "about": "For levelling. To insist on the experience roll, ask for more matches.",
+   "needed": 2,
+   "rolls": [
+    {
+     "name": "Elevated",
+     "least": 12
+    },
+    {
+     "name": "Breeding",
+     "least": 5
+    },
+    {
+     "name": "Brimming",
+     "least": 25
+    },
+    {
+     "name": "Teeming",
+     "least": 30
+    }
+   ]
+  }
+ ]
+}
